@@ -1,0 +1,161 @@
+{
+  "config": {
+    "receiver": "qwen",
+    "device": "cpu",
+    "kind": "linear",
+    "dtype": "float32",
+    "task": "retrieval",
+    "slots": 4,
+    "width": 64,
+    "layer": -1,
+    "train": 8,
+    "eval": 4,
+    "epochs": 1,
+    "batch": 8,
+    "seed": 701,
+    "text_baseline": false
+  },
+  "models": {
+    "sender": [
+      "Qwen/Qwen2.5-0.5B-Instruct",
+      "7ae557604adf67be50417f59c2c2f167def9a775"
+    ],
+    "receiver": [
+      "Qwen/Qwen2.5-0.5B-Instruct",
+      "7ae557604adf67be50417f59c2c2f167def9a775"
+    ]
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.8.0",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "threads": 4,
+    "deterministic": false,
+    "transformers": "4.56.2",
+    "safetensors": "0.6.2"
+  },
+  "data_seeds": [
+    801,
+    802,
+    803
+  ],
+  "history": [
+    {
+      "loss": 0.7451198101043701,
+      "validation_accuracy": 0.5
+    }
+  ],
+  "first_batch_adapter_gradient_norms": [
+    32.43220520019531,
+    0.10327448695898056,
+    245.6280975341797,
+    5.343916893005371
+  ],
+  "adapter_parameters": 287872,
+  "frozen_parameters": {
+    "sender": 494032768,
+    "receiver": 494032768
+  },
+  "sender_generate_calls_on_latent_path": 0,
+  "sender_hidden_ms_per_example": 15.103302250281558,
+  "compressor_ms_per_example": 0.01876050009741448,
+  "latent_path_ms_per_example": 37.63489600169123,
+  "peak_process_rss_bytes": 5344804864,
+  "payload_bits": 8192,
+  "frame_bits": 9792,
+  "paired_intervention_flip_rate": 0.0,
+  "metrics": {
+    "latent": {
+      "accuracy": 0.5,
+      "correct": 2,
+      "count": 4,
+      "receiver_path_ms_per_example": 22.531593751409673,
+      "predictions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "decoder_ms_per_example": 0.0034582499210955575
+    },
+    "paired_swap": {
+      "accuracy": 0.5,
+      "correct": 2,
+      "count": 4,
+      "receiver_path_ms_per_example": 22.519187499710824,
+      "predictions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "decoder_ms_per_example": 0.003385250238352455
+    },
+    "shuffled": {
+      "accuracy": 0.5,
+      "correct": 2,
+      "count": 4,
+      "receiver_path_ms_per_example": 22.44983324999339,
+      "predictions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "decoder_ms_per_example": 0.0034164986573159695
+    },
+    "random": {
+      "accuracy": 0.25,
+      "correct": 1,
+      "count": 4,
+      "receiver_path_ms_per_example": 22.456103999502375,
+      "predictions": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "decoder_ms_per_example": 0.0034895001590484753
+    },
+    "no_message": {
+      "accuracy": 0.5,
+      "correct": 2,
+      "count": 4,
+      "receiver_path_ms_per_example": 18.9933542496874,
+      "predictions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "decoder_ms_per_example": 0.0
+    },
+    "full_context": {
+      "accuracy": 1.0,
+      "correct": 4,
+      "count": 4,
+      "receiver_path_ms_per_example": 23.098312500223983,
+      "predictions": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "decoder_ms_per_example": 0.0
+    },
+    "token_budget_single_model": {
+      "accuracy": 1.0,
+      "correct": 4,
+      "count": 4,
+      "receiver_path_ms_per_example": 26.31780199953937,
+      "predictions": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "decoder_ms_per_example": 0.0,
+      "parameter_token_budget_ratio": 1.0
+    }
+  }
+}

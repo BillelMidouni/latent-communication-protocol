@@ -38,6 +38,7 @@ Training emits per-epoch JSON lines plus a final JSON summary. CPU is supported.
 - [Genesis-004 — Protocol Transfer](research/genesis-004.md)
 - [Genesis-005 — Shared Neural Communication](research/genesis-005.md)
 - [Genesis-006 — Collaborative Intelligence](research/genesis-006.md)
+- [Genesis-007 — Real Neural Communication](research/genesis-007.md)
 - [Cortex-001 — Neural Reasoning](research/cortex-001.md)
 - [Research journal](research/journal.md)
 
@@ -70,9 +71,17 @@ research/
   ci.yml
 ```
 
-## Next experiments
+## Run the pretrained model demo
 
-**Genesis-007 — Real Neural Communication.** Test private-evidence transfer between frozen pretrained language models through binary latent messages.
+The demonstration spawns two local processes. A frozen Qwen sender
+encodes its private context, and a frozen Qwen or SmolLM2 receiver
+answers with a binary latent frame and its own query. The sender performs
+zero text generation calls. The Genesis-007 report has pinned setup,
+training and demonstration commands for both model pairings.
+[Genesis-007 reproduction](research/genesis-007.md#reproduction)
+
+The reusable runtime lives in `lcp/protocol/`, `lcp/network.py`
+and `lcp/adapters/`.
 
 The [research roadmap](research/roadmap.md) defines the experiment controls and modular Python framework. The [research hypotheses](research/hypotheses.md) specify what evidence would support each claim.
 

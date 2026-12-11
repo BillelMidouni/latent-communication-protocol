@@ -1,0 +1,62 @@
+[
+  {
+    "bundle": "qwen-revised",
+    "example": 0,
+    "frame_bytes": 1224,
+    "sender_generate_calls": 0,
+    "answer": "0",
+    "payload_bytes": 1024,
+    "expected": "0",
+    "cold_wall_seconds": 1.7997482499995385
+  },
+  {
+    "bundle": "qwen-revised",
+    "example": 1,
+    "frame_bytes": 1224,
+    "sender_generate_calls": 0,
+    "answer": "1",
+    "payload_bytes": 1024,
+    "expected": "1",
+    "cold_wall_seconds": 1.7733249590019113
+  },
+  {
+    "bundle": "smollm-revised",
+    "example": 0,
+    "frame_bytes": 716,
+    "sender_generate_calls": 0,
+    "answer": "0",
+    "payload_bytes": 512,
+    "expected": "0",
+    "cold_wall_seconds": 1.7093555419996846
+  },
+  {
+    "bundle": "smollm-revised",
+    "example": 1,
+    "frame_bytes": 716,
+    "sender_generate_calls": 0,
+    "answer": "1",
+    "payload_bytes": 512,
+    "expected": "1",
+    "cold_wall_seconds": 1.7101850409962935
+  },
+  {
+    "bundle": "int8",
+    "example": 0,
+    "frame_bytes": 454,
+    "sender_generate_calls": 0,
+    "answer": "0",
+    "payload_bytes": 256,
+    "expected": "0",
+    "cold_wall_seconds": 1.7112663329971838
+  },
+  {
+    "bundle": "int8",
+    "example": 1,
+    "frame_bytes": 454,
+    "sender_generate_calls": 0,
+    "answer": "1",
+    "payload_bytes": 256,
+    "expected": "1",
+    "cold_wall_seconds": 1.7689648750019842
+  }
+]
