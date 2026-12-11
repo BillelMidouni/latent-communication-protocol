@@ -1,0 +1,33 @@
+{"epoch": 1, "train_loss": 1.389964, "attribute_accuracy": 0.2708333432674408, "exact_scene_accuracy": 0.0, "loss": 1.379894733428955}
+{"epoch": 10, "train_loss": 1.21423, "attribute_accuracy": 0.3541666567325592, "exact_scene_accuracy": 0.0625, "loss": 1.3165918588638306}
+{"epoch": 20, "train_loss": 0.820847, "attribute_accuracy": 0.5625, "exact_scene_accuracy": 0.125, "loss": 1.0447708368301392}
+{"epoch": 30, "train_loss": 0.420811, "attribute_accuracy": 0.6875, "exact_scene_accuracy": 0.3125, "loss": 0.7357299327850342}
+{"epoch": 40, "train_loss": 0.144414, "attribute_accuracy": 0.75, "exact_scene_accuracy": 0.4375, "loss": 0.47799476981163025}
+{"epoch": 50, "train_loss": 0.045407, "attribute_accuracy": 0.8541666865348816, "exact_scene_accuracy": 0.6875, "loss": 0.30534008145332336}
+{"epoch": 60, "train_loss": 0.016302, "attribute_accuracy": 0.9166666865348816, "exact_scene_accuracy": 0.8125, "loss": 0.2399594634771347}
+{"epoch": 70, "train_loss": 0.006872, "attribute_accuracy": 0.9166666865348816, "exact_scene_accuracy": 0.8125, "loss": 0.22661477327346802}
+{"epoch": 80, "train_loss": 0.003888, "attribute_accuracy": 0.9166666865348816, "exact_scene_accuracy": 0.8125, "loss": 0.2199236899614334}
+{"epoch": 90, "train_loss": 0.002681, "attribute_accuracy": 0.9166666865348816, "exact_scene_accuracy": 0.8125, "loss": 0.21111750602722168}
+{"epoch": 100, "train_loss": 0.002064, "attribute_accuracy": 0.9375, "exact_scene_accuracy": 0.875, "loss": 0.19932925701141357}
+{
+  "experiment": "Genesis-001",
+  "seed": 42,
+  "epochs": 100,
+  "message_dim": 16,
+  "train_scenes": 48,
+  "test_scenes": 16,
+  "no_message_baseline": {
+    "attribute_accuracy": 0.125,
+    "exact_scene_accuracy": 0.0
+  },
+  "untrained": {
+    "attribute_accuracy": 0.3125,
+    "exact_scene_accuracy": 0.0,
+    "loss": 1.37783682346344
+  },
+  "trained": {
+    "attribute_accuracy": 0.9375,
+    "exact_scene_accuracy": 0.875,
+    "loss": 0.19932925701141357
+  }
+}

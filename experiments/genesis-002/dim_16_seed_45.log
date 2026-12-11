@@ -1,0 +1,33 @@
+{"epoch": 1, "train_loss": 1.40038, "attribute_accuracy": 0.2708333432674408, "exact_scene_accuracy": 0.0, "loss": 1.3789072036743164}
+{"epoch": 10, "train_loss": 1.221219, "attribute_accuracy": 0.4166666567325592, "exact_scene_accuracy": 0.0625, "loss": 1.3161371946334839}
+{"epoch": 20, "train_loss": 0.798196, "attribute_accuracy": 0.4791666567325592, "exact_scene_accuracy": 0.0625, "loss": 1.155714511871338}
+{"epoch": 30, "train_loss": 0.441117, "attribute_accuracy": 0.5833333134651184, "exact_scene_accuracy": 0.0625, "loss": 0.9788246154785156}
+{"epoch": 40, "train_loss": 0.202516, "attribute_accuracy": 0.6458333134651184, "exact_scene_accuracy": 0.25, "loss": 0.80916428565979}
+{"epoch": 50, "train_loss": 0.065606, "attribute_accuracy": 0.7291666865348816, "exact_scene_accuracy": 0.375, "loss": 0.7243270874023438}
+{"epoch": 60, "train_loss": 0.019925, "attribute_accuracy": 0.7708333134651184, "exact_scene_accuracy": 0.4375, "loss": 0.6255225539207458}
+{"epoch": 70, "train_loss": 0.007921, "attribute_accuracy": 0.7708333134651184, "exact_scene_accuracy": 0.5, "loss": 0.5273212790489197}
+{"epoch": 80, "train_loss": 0.004188, "attribute_accuracy": 0.7708333134651184, "exact_scene_accuracy": 0.5, "loss": 0.4361574649810791}
+{"epoch": 90, "train_loss": 0.002702, "attribute_accuracy": 0.8125, "exact_scene_accuracy": 0.625, "loss": 0.3760101795196533}
+{"epoch": 100, "train_loss": 0.001964, "attribute_accuracy": 0.8958333134651184, "exact_scene_accuracy": 0.8125, "loss": 0.3408224880695343}
+{
+  "experiment": "Genesis-001",
+  "seed": 45,
+  "epochs": 100,
+  "message_dim": 16,
+  "train_scenes": 48,
+  "test_scenes": 16,
+  "no_message_baseline": {
+    "attribute_accuracy": 0.1666666716337204,
+    "exact_scene_accuracy": 0.0
+  },
+  "untrained": {
+    "attribute_accuracy": 0.2708333432674408,
+    "exact_scene_accuracy": 0.0,
+    "loss": 1.3834789991378784
+  },
+  "trained": {
+    "attribute_accuracy": 0.8958333134651184,
+    "exact_scene_accuracy": 0.8125,
+    "loss": 0.3408224880695343
+  }
+}

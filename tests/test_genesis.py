@@ -2,8 +2,14 @@ import pytest
 import torch
 
 from lcp.genesis import (
-    Receiver, Sender, encode_scenes, evaluate, make_scenes, majority_baseline,
-    run, split_scenes,
+    Receiver,
+    Sender,
+    encode_scenes,
+    evaluate,
+    majority_baseline,
+    make_scenes,
+    run,
+    split_scenes,
 )
 
 
