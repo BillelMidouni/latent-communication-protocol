@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="270"
+ viewBox="0 0 750 270" role="img">
+<title>Held-out scenes projected onto train-fitted principal components</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#222">
+<text x="30" y="22">Attribute 1</text>
+<rect x="30" y="35" width="205" height="180" fill="none" stroke="#aaa"/>
+<text x="30" y="232">PC2 ↑ / PC1 →</text>
+<circle cx="131.87" cy="95.49" r="4" fill="#d55e00"><title>[1, 2, 3]</title></circle>
+<circle cx="205.43" cy="165.94" r="4" fill="#d55e00"><title>[1, 1, 0]</title></circle>
+<circle cx="158.20" cy="160.24" r="4" fill="#a24a89"><title>[3, 3, 2]</title></circle>
+<circle cx="227.00" cy="150.80" r="4" fill="#a24a89"><title>[3, 1, 3]</title></circle>
+<circle cx="97.27" cy="86.69" r="4" fill="#0072b2"><title>[0, 1, 1]</title></circle>
+<circle cx="90.69" cy="86.79" r="4" fill="#009e73"><title>[2, 1, 1]</title></circle>
+<circle cx="156.09" cy="204.80" r="4" fill="#009e73"><title>[2, 1, 3]</title></circle>
+<circle cx="67.98" cy="207.00" r="4" fill="#009e73"><title>[2, 3, 2]</title></circle>
+<circle cx="101.25" cy="152.91" r="4" fill="#a24a89"><title>[3, 0, 2]</title></circle>
+<circle cx="139.47" cy="64.17" r="4" fill="#a24a89"><title>[3, 2, 2]</title></circle>
+<circle cx="61.01" cy="140.99" r="4" fill="#d55e00"><title>[1, 0, 2]</title></circle>
+<circle cx="128.86" cy="203.77" r="4" fill="#0072b2"><title>[0, 2, 0]</title></circle>
+<circle cx="38.00" cy="163.20" r="4" fill="#0072b2"><title>[0, 3, 1]</title></circle>
+<circle cx="110.74" cy="162.85" r="4" fill="#0072b2"><title>[0, 2, 3]</title></circle>
+<circle cx="132.75" cy="43.00" r="4" fill="#d55e00"><title>[1, 1, 1]</title></circle>
+<circle cx="83.76" cy="138.50" r="4" fill="#009e73"><title>[2, 2, 3]</title></circle>
+<text x="275" y="22">Attribute 2</text>
+<rect x="275" y="35" width="205" height="180" fill="none" stroke="#aaa"/>
+<text x="275" y="232">PC2 ↑ / PC1 →</text>
+<circle cx="376.87" cy="95.49" r="4" fill="#009e73"><title>[1, 2, 3]</title></circle>
+<circle cx="450.43" cy="165.94" r="4" fill="#d55e00"><title>[1, 1, 0]</title></circle>
+<circle cx="403.20" cy="160.24" r="4" fill="#a24a89"><title>[3, 3, 2]</title></circle>
+<circle cx="472.00" cy="150.80" r="4" fill="#d55e00"><title>[3, 1, 3]</title></circle>
+<circle cx="342.27" cy="86.69" r="4" fill="#d55e00"><title>[0, 1, 1]</title></circle>
+<circle cx="335.69" cy="86.79" r="4" fill="#d55e00"><title>[2, 1, 1]</title></circle>
+<circle cx="401.09" cy="204.80" r="4" fill="#d55e00"><title>[2, 1, 3]</title></circle>
+<circle cx="312.98" cy="207.00" r="4" fill="#a24a89"><title>[2, 3, 2]</title></circle>
+<circle cx="346.25" cy="152.91" r="4" fill="#0072b2"><title>[3, 0, 2]</title></circle>
+<circle cx="384.47" cy="64.17" r="4" fill="#009e73"><title>[3, 2, 2]</title></circle>
+<circle cx="306.01" cy="140.99" r="4" fill="#0072b2"><title>[1, 0, 2]</title></circle>
+<circle cx="373.86" cy="203.77" r="4" fill="#009e73"><title>[0, 2, 0]</title></circle>
+<circle cx="283.00" cy="163.20" r="4" fill="#a24a89"><title>[0, 3, 1]</title></circle>
+<circle cx="355.74" cy="162.85" r="4" fill="#009e73"><title>[0, 2, 3]</title></circle>
+<circle cx="377.75" cy="43.00" r="4" fill="#d55e00"><title>[1, 1, 1]</title></circle>
+<circle cx="328.76" cy="138.50" r="4" fill="#009e73"><title>[2, 2, 3]</title></circle>
+<text x="520" y="22">Attribute 3</text>
+<rect x="520" y="35" width="205" height="180" fill="none" stroke="#aaa"/>
+<text x="520" y="232">PC2 ↑ / PC1 →</text>
+<circle cx="621.87" cy="95.49" r="4" fill="#a24a89"><title>[1, 2, 3]</title></circle>
+<circle cx="695.43" cy="165.94" r="4" fill="#0072b2"><title>[1, 1, 0]</title></circle>
+<circle cx="648.20" cy="160.24" r="4" fill="#009e73"><title>[3, 3, 2]</title></circle>
+<circle cx="717.00" cy="150.80" r="4" fill="#a24a89"><title>[3, 1, 3]</title></circle>
+<circle cx="587.27" cy="86.69" r="4" fill="#d55e00"><title>[0, 1, 1]</title></circle>
+<circle cx="580.69" cy="86.79" r="4" fill="#d55e00"><title>[2, 1, 1]</title></circle>
+<circle cx="646.09" cy="204.80" r="4" fill="#a24a89"><title>[2, 1, 3]</title></circle>
+<circle cx="557.98" cy="207.00" r="4" fill="#009e73"><title>[2, 3, 2]</title></circle>
+<circle cx="591.25" cy="152.91" r="4" fill="#009e73"><title>[3, 0, 2]</title></circle>
+<circle cx="629.47" cy="64.17" r="4" fill="#009e73"><title>[3, 2, 2]</title></circle>
+<circle cx="551.01" cy="140.99" r="4" fill="#009e73"><title>[1, 0, 2]</title></circle>
+<circle cx="618.86" cy="203.77" r="4" fill="#0072b2"><title>[0, 2, 0]</title></circle>
+<circle cx="528.00" cy="163.20" r="4" fill="#d55e00"><title>[0, 3, 1]</title></circle>
+<circle cx="600.74" cy="162.85" r="4" fill="#a24a89"><title>[0, 2, 3]</title></circle>
+<circle cx="622.75" cy="43.00" r="4" fill="#d55e00"><title>[1, 1, 1]</title></circle>
+<circle cx="573.76" cy="138.50" r="4" fill="#a24a89"><title>[2, 2, 3]</title></circle>
+<circle cx="30" cy="253" r="4" fill="#0072b2"/>
+<text x="39" y="257">Value 0</text>
+<circle cx="105" cy="253" r="4" fill="#d55e00"/>
+<text x="114" y="257">Value 1</text>
+<circle cx="180" cy="253" r="4" fill="#009e73"/>
+<text x="189" y="257">Value 2</text>
+<circle cx="255" cy="253" r="4" fill="#a24a89"/>
+<text x="264" y="257">Value 3</text>
+</g></svg>

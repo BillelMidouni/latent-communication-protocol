@@ -24,17 +24,28 @@ Training emits per-epoch JSON lines plus a final JSON summary. CPU is supported.
 
 ## Baselines and limitations
 
-- **No-message receiver**: the marginal-frequency baseline, computed on the held-out test split.
+- **No-message receiver**: the training-set attribute modes, evaluated on the held-out test split.
 - **Untrained sender–receiver**: measured before optimization.
 - **Learned continuous message**: trained jointly, evaluated on held-out compositions of attributes.
-- **Not yet implemented**: text-based LLM communication, independently trained receivers, other model families, quantized latent messages, timing/energy benchmarks.
+- **Not yet implemented**: text-based LLM communication, independently trained receivers, other model families, timing/energy benchmarks.
 - A low attribute error only establishes success on the synthetic task. It does not imply semantic universality, absence of shortcuts, or transfer across architectures.
+
+## Experiment results
+
+- [Genesis-001 reproduction and Genesis-002 log audit](research/genesis-001-002.md)
+- [Genesis-003 — Neural Language Discovery](research/genesis-003.md)
+- [Research journal](research/journal.md)
+
+Run the complete Genesis-003 CPU sweep with `python -m lcp.genesis003`.
+It saves metrics, PCA plots and checkpoints under `outputs/genesis-003/`.
+For a smaller run, pass `--dimensions 8 --seeds 42`.
 
 ## Repository layout
 
 ```text
 lcp/
   genesis.py       # data, sender, receiver, training, evaluation
+  genesis003.py    # checkpoint selection and latent-channel diagnostics
 tests/
   test_genesis.py
 research/
