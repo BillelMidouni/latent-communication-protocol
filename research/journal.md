@@ -28,3 +28,18 @@
   recovered 45.39% with 32 paired fitting examples and 12 labeled validation
   examples. Reloaded all 30 pair checkpoints and reproduced every matrix cell.
   [Genesis-004 report](genesis-004.md)
+
+### Cortex-001
+
+- Built balanced counterfactual graph families with randomized entity IDs,
+  distractors and longer-chain holdouts. Breadth-first search verified
+  every label and positive path length before training.
+- Trained three instrumented Transformers. Mean accuracy was 50.78%
+  on unseen two- to four-hop graphs and 49.74% on five- to six-hop graphs.
+  Layer-0 and untrained controls explained the apparent hop-4 readout on
+  four-hop graphs. Patching and head ablation produced no consistent
+  evidence of a learned traversal mechanism.
+- Repeated the three training runs with identical validation histories
+  and probe metrics. Reloaded the checkpoints and reproduced every saved
+  attention, residual and logit snapshot.
+  [Cortex-001 report](cortex-001.md)

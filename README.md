@@ -36,6 +36,7 @@ Training emits per-epoch JSON lines plus a final JSON summary. CPU is supported.
 - [Genesis-003 — Neural Language Discovery](research/genesis-003.md)
 - [Genesis-003 supplementary controls](research/genesis-003-controls.md)
 - [Genesis-004 — Protocol Transfer](research/genesis-004.md)
+- [Cortex-001 — Neural Reasoning](research/cortex-001.md)
 - [Research journal](research/journal.md)
 
 Run the complete Genesis-003 CPU sweep with `python -m lcp.genesis003`.
@@ -43,6 +44,10 @@ It saves metrics, PCA plots and checkpoints under `outputs/genesis-003/`.
 For a smaller run, pass `--dimensions 8 --seeds 42`. Run the supplementary
 controls with `python -m lcp.genesis003_controls` and the transfer sweep with
 `python -m lcp.genesis004`.
+
+Run the separate Cortex experiment with `python -m lcp.cortex.experiment`.
+It saves model checkpoints, activation snapshots and diagnostic metrics under
+`outputs/cortex-001/`.
 
 ## Repository layout
 

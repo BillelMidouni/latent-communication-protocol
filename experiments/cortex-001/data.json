@@ -1,0 +1,438 @@
+{
+  "environment": {
+    "python": "3.15.2",
+    "torch": "2.15.0",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "threads": 1,
+    "deterministic": true
+  },
+  "data_seeds": {
+    "train": 601,
+    "validation": 602,
+    "test": 603,
+    "longer": 604
+  },
+  "epochs": 20,
+  "train_families": 1536,
+  "evaluation_families": 192,
+  "baselines": {
+    "train": {
+      "constant_negative": {
+        "accuracy": 0.5,
+        "both_counterfactuals_correct": 0.0,
+        "positive_minus_negative_logit": 0.0,
+        "by_task_hops": {
+          "task_0_hops_2": {
+            "examples": 512,
+            "correct": 256
+          },
+          "task_0_hops_3": {
+            "examples": 512,
+            "correct": 256
+          },
+          "task_0_hops_4": {
+            "examples": 512,
+            "correct": 256
+          },
+          "task_1_hops_2": {
+            "examples": 512,
+            "correct": 256
+          },
+          "task_1_hops_3": {
+            "examples": 512,
+            "correct": 256
+          },
+          "task_1_hops_4": {
+            "examples": 512,
+            "correct": 256
+          }
+        }
+      },
+      "direct_edge": {
+        "accuracy": 0.5,
+        "both_counterfactuals_correct": 0.0,
+        "positive_minus_negative_logit": 0.0,
+        "by_task_hops": {
+          "task_0_hops_2": {
+            "examples": 512,
+            "correct": 256
+          },
+          "task_0_hops_3": {
+            "examples": 512,
+            "correct": 256
+          },
+          "task_0_hops_4": {
+            "examples": 512,
+            "correct": 256
+          },
+          "task_1_hops_2": {
+            "examples": 512,
+            "correct": 256
+          },
+          "task_1_hops_3": {
+            "examples": 512,
+            "correct": 256
+          },
+          "task_1_hops_4": {
+            "examples": 512,
+            "correct": 256
+          }
+        }
+      },
+      "breadth_first_search": {
+        "accuracy": 1.0,
+        "both_counterfactuals_correct": 1.0,
+        "positive_minus_negative_logit": 1.0,
+        "by_task_hops": {
+          "task_0_hops_2": {
+            "examples": 512,
+            "correct": 512
+          },
+          "task_0_hops_3": {
+            "examples": 512,
+            "correct": 512
+          },
+          "task_0_hops_4": {
+            "examples": 512,
+            "correct": 512
+          },
+          "task_1_hops_2": {
+            "examples": 512,
+            "correct": 512
+          },
+          "task_1_hops_3": {
+            "examples": 512,
+            "correct": 512
+          },
+          "task_1_hops_4": {
+            "examples": 512,
+            "correct": 512
+          }
+        }
+      }
+    },
+    "validation": {
+      "constant_negative": {
+        "accuracy": 0.5,
+        "both_counterfactuals_correct": 0.0,
+        "positive_minus_negative_logit": 0.0,
+        "by_task_hops": {
+          "task_0_hops_2": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_0_hops_3": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_0_hops_4": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_2": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_3": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_4": {
+            "examples": 64,
+            "correct": 32
+          }
+        }
+      },
+      "direct_edge": {
+        "accuracy": 0.5,
+        "both_counterfactuals_correct": 0.0,
+        "positive_minus_negative_logit": 0.0,
+        "by_task_hops": {
+          "task_0_hops_2": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_0_hops_3": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_0_hops_4": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_2": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_3": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_4": {
+            "examples": 64,
+            "correct": 32
+          }
+        }
+      },
+      "breadth_first_search": {
+        "accuracy": 1.0,
+        "both_counterfactuals_correct": 1.0,
+        "positive_minus_negative_logit": 1.0,
+        "by_task_hops": {
+          "task_0_hops_2": {
+            "examples": 64,
+            "correct": 64
+          },
+          "task_0_hops_3": {
+            "examples": 64,
+            "correct": 64
+          },
+          "task_0_hops_4": {
+            "examples": 64,
+            "correct": 64
+          },
+          "task_1_hops_2": {
+            "examples": 64,
+            "correct": 64
+          },
+          "task_1_hops_3": {
+            "examples": 64,
+            "correct": 64
+          },
+          "task_1_hops_4": {
+            "examples": 64,
+            "correct": 64
+          }
+        }
+      }
+    },
+    "test": {
+      "constant_negative": {
+        "accuracy": 0.5,
+        "both_counterfactuals_correct": 0.0,
+        "positive_minus_negative_logit": 0.0,
+        "by_task_hops": {
+          "task_0_hops_2": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_0_hops_3": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_0_hops_4": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_2": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_3": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_4": {
+            "examples": 64,
+            "correct": 32
+          }
+        }
+      },
+      "direct_edge": {
+        "accuracy": 0.5,
+        "both_counterfactuals_correct": 0.0,
+        "positive_minus_negative_logit": 0.0,
+        "by_task_hops": {
+          "task_0_hops_2": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_0_hops_3": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_0_hops_4": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_2": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_3": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_4": {
+            "examples": 64,
+            "correct": 32
+          }
+        }
+      },
+      "breadth_first_search": {
+        "accuracy": 1.0,
+        "both_counterfactuals_correct": 1.0,
+        "positive_minus_negative_logit": 1.0,
+        "by_task_hops": {
+          "task_0_hops_2": {
+            "examples": 64,
+            "correct": 64
+          },
+          "task_0_hops_3": {
+            "examples": 64,
+            "correct": 64
+          },
+          "task_0_hops_4": {
+            "examples": 64,
+            "correct": 64
+          },
+          "task_1_hops_2": {
+            "examples": 64,
+            "correct": 64
+          },
+          "task_1_hops_3": {
+            "examples": 64,
+            "correct": 64
+          },
+          "task_1_hops_4": {
+            "examples": 64,
+            "correct": 64
+          }
+        }
+      }
+    },
+    "longer": {
+      "constant_negative": {
+        "accuracy": 0.5,
+        "both_counterfactuals_correct": 0.0,
+        "positive_minus_negative_logit": 0.0,
+        "by_task_hops": {
+          "task_0_hops_5": {
+            "examples": 96,
+            "correct": 48
+          },
+          "task_0_hops_6": {
+            "examples": 96,
+            "correct": 48
+          },
+          "task_1_hops_5": {
+            "examples": 96,
+            "correct": 48
+          },
+          "task_1_hops_6": {
+            "examples": 96,
+            "correct": 48
+          }
+        }
+      },
+      "direct_edge": {
+        "accuracy": 0.5,
+        "both_counterfactuals_correct": 0.0,
+        "positive_minus_negative_logit": 0.0,
+        "by_task_hops": {
+          "task_0_hops_5": {
+            "examples": 96,
+            "correct": 48
+          },
+          "task_0_hops_6": {
+            "examples": 96,
+            "correct": 48
+          },
+          "task_1_hops_5": {
+            "examples": 96,
+            "correct": 48
+          },
+          "task_1_hops_6": {
+            "examples": 96,
+            "correct": 48
+          }
+        }
+      },
+      "breadth_first_search": {
+        "accuracy": 1.0,
+        "both_counterfactuals_correct": 1.0,
+        "positive_minus_negative_logit": 1.0,
+        "by_task_hops": {
+          "task_0_hops_5": {
+            "examples": 96,
+            "correct": 96
+          },
+          "task_0_hops_6": {
+            "examples": 96,
+            "correct": 96
+          },
+          "task_1_hops_5": {
+            "examples": 96,
+            "correct": 96
+          },
+          "task_1_hops_6": {
+            "examples": 96,
+            "correct": 96
+          }
+        }
+      }
+    }
+  },
+  "bag_of_entities": {
+    "selection": {
+      "validation_accuracy": 0.5,
+      "regularization": 0.01
+    },
+    "evaluation": {
+      "test": {
+        "accuracy": 0.5,
+        "both_counterfactuals_correct": 0.0,
+        "positive_minus_negative_logit": 0.0,
+        "by_task_hops": {
+          "task_0_hops_2": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_0_hops_3": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_0_hops_4": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_2": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_3": {
+            "examples": 64,
+            "correct": 32
+          },
+          "task_1_hops_4": {
+            "examples": 64,
+            "correct": 32
+          }
+        }
+      },
+      "longer": {
+        "accuracy": 0.5,
+        "both_counterfactuals_correct": 0.0,
+        "positive_minus_negative_logit": 0.0,
+        "by_task_hops": {
+          "task_0_hops_5": {
+            "examples": 96,
+            "correct": 48
+          },
+          "task_0_hops_6": {
+            "examples": 96,
+            "correct": 48
+          },
+          "task_1_hops_5": {
+            "examples": 96,
+            "correct": 48
+          },
+          "task_1_hops_6": {
+            "examples": 96,
+            "correct": 48
+          }
+        }
+      }
+    }
+  }
+}
