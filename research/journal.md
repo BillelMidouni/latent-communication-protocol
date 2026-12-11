@@ -82,3 +82,15 @@
   chance. Longer chains remained near chance under the tested ring budgets.
   The fixed symbolic frontier matched the learned gates.
   [Genesis-006 report](genesis-006.md)
+
+### Genesis-007 pretrained model experiment
+
+- Qwen-to-Qwen and Qwen-to-SmolLM2 each recovered all 32 private bits
+  on held-out retrieval examples and flipped all answers under paired
+  message swaps. The generated-text and full-context controls also
+  solved retrieval. All five additional task families stayed at chance
+  in their small exploratory runs.
+- Verified native binary exchange between separately spawned model
+  processes and recorded zero sender generation calls. The pinned
+  Llama checkpoint required credentials, so the cross-family run used
+  the public SmolLM2 checkpoint. [Genesis-007 report](genesis-007.md)
