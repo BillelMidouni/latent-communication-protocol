@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-labelledby="title">
+<title id="title">Genesis-005 calibration accuracy by transfer condition</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#222">
+<text x="16" y="24" font-size="16">Exact scene accuracy on held-out scenes</text>
+<text x="16" y="51" font-weight="bold">Independent swaps</text>
+<text x="141" y="67">Width 4</text>
+<path d="M 66 222.0 h 204" stroke="#ddd"/>
+<text x="58" y="226.0" text-anchor="end">0%</text>
+<path d="M 66 184.5 h 204" stroke="#ddd"/>
+<text x="58" y="188.5" text-anchor="end">25%</text>
+<path d="M 66 147.0 h 204" stroke="#ddd"/>
+<text x="58" y="151.0" text-anchor="end">50%</text>
+<path d="M 66 109.5 h 204" stroke="#ddd"/>
+<text x="58" y="113.5" text-anchor="end">75%</text>
+<path d="M 66 72.0 h 204" stroke="#ddd"/>
+<text x="58" y="76.0" text-anchor="end">100%</text>
+<text x="66" y="239" text-anchor="middle">0</text>
+<text x="100" y="239" text-anchor="middle">1</text>
+<text x="134" y="239" text-anchor="middle">2</text>
+<text x="168" y="239" text-anchor="middle">4</text>
+<text x="202" y="239" text-anchor="middle">8</text>
+<text x="236" y="239" text-anchor="middle">16</text>
+<text x="270" y="239" text-anchor="middle">32</text>
+<polyline points="66,220.44 100,222.00 134,221.22 168,222.00 202,220.44 236,220.44 270,221.22" fill="none" stroke="#147d73" stroke-width="2"/>
+<polyline points="66,220.44 100,222.00 134,222.00 168,221.22 202,220.44 236,219.66 270,218.09" fill="none" stroke="#325fb3" stroke-width="2"/>
+<polyline points="66,220.44 100,222.00 134,220.44 168,222.00 202,221.22 236,222.00 270,221.22" fill="none" stroke="#aa4b22" stroke-width="2"/>
+<text x="411" y="67">Width 8</text>
+<path d="M 336 222.0 h 204" stroke="#ddd"/>
+<path d="M 336 184.5 h 204" stroke="#ddd"/>
+<path d="M 336 147.0 h 204" stroke="#ddd"/>
+<path d="M 336 109.5 h 204" stroke="#ddd"/>
+<path d="M 336 72.0 h 204" stroke="#ddd"/>
+<text x="336" y="239" text-anchor="middle">0</text>
+<text x="370" y="239" text-anchor="middle">1</text>
+<text x="404" y="239" text-anchor="middle">2</text>
+<text x="438" y="239" text-anchor="middle">4</text>
+<text x="472" y="239" text-anchor="middle">8</text>
+<text x="506" y="239" text-anchor="middle">16</text>
+<text x="540" y="239" text-anchor="middle">32</text>
+<polyline points="336,218.88 370,221.22 404,218.09 438,214.19 472,202.47 506,201.69 540,200.12" fill="none" stroke="#147d73" stroke-width="2"/>
+<polyline points="336,218.88 370,221.22 404,220.44 438,217.31 472,209.50 506,207.16 540,203.25" fill="none" stroke="#325fb3" stroke-width="2"/>
+<polyline points="336,218.88 370,218.09 404,218.88 438,219.66 472,213.41 506,211.84 540,207.94" fill="none" stroke="#aa4b22" stroke-width="2"/>
+<text x="681" y="67">Width 32</text>
+<path d="M 606 222.0 h 204" stroke="#ddd"/>
+<path d="M 606 184.5 h 204" stroke="#ddd"/>
+<path d="M 606 147.0 h 204" stroke="#ddd"/>
+<path d="M 606 109.5 h 204" stroke="#ddd"/>
+<path d="M 606 72.0 h 204" stroke="#ddd"/>
+<text x="606" y="239" text-anchor="middle">0</text>
+<text x="640" y="239" text-anchor="middle">1</text>
+<text x="674" y="239" text-anchor="middle">2</text>
+<text x="708" y="239" text-anchor="middle">4</text>
+<text x="742" y="239" text-anchor="middle">8</text>
+<text x="776" y="239" text-anchor="middle">16</text>
+<text x="810" y="239" text-anchor="middle">32</text>
+<polyline points="606,222.00 640,222.00 674,222.00 708,215.75 742,193.88 776,166.53 810,159.50" fill="none" stroke="#147d73" stroke-width="2"/>
+<polyline points="606,222.00 640,222.00 674,221.22 708,218.09 742,200.12 776,172.00 810,157.94" fill="none" stroke="#325fb3" stroke-width="2"/>
+<polyline points="606,222.00 640,222.00 674,222.00 708,222.00 742,214.97 776,188.41 810,174.34" fill="none" stroke="#aa4b22" stroke-width="2"/>
+<text x="16" y="271" font-weight="bold">Population held-out pairs</text>
+<text x="141" y="287">Width 4</text>
+<path d="M 66 442.0 h 204" stroke="#ddd"/>
+<text x="58" y="446.0" text-anchor="end">0%</text>
+<path d="M 66 404.5 h 204" stroke="#ddd"/>
+<text x="58" y="408.5" text-anchor="end">25%</text>
+<path d="M 66 367.0 h 204" stroke="#ddd"/>
+<text x="58" y="371.0" text-anchor="end">50%</text>
+<path d="M 66 329.5 h 204" stroke="#ddd"/>
+<text x="58" y="333.5" text-anchor="end">75%</text>
+<path d="M 66 292.0 h 204" stroke="#ddd"/>
+<text x="58" y="296.0" text-anchor="end">100%</text>
+<text x="66" y="459" text-anchor="middle">0</text>
+<text x="100" y="459" text-anchor="middle">1</text>
+<text x="134" y="459" text-anchor="middle">2</text>
+<text x="168" y="459" text-anchor="middle">4</text>
+<text x="202" y="459" text-anchor="middle">8</text>
+<text x="236" y="459" text-anchor="middle">16</text>
+<text x="270" y="459" text-anchor="middle">32</text>
+<polyline points="66,440.44 100,441.22 134,442.00 168,440.44 202,438.88 236,439.66 270,442.00" fill="none" stroke="#147d73" stroke-width="2"/>
+<polyline points="66,440.44 100,441.22 134,442.00 168,440.44 202,440.44 236,440.44 270,440.44" fill="none" stroke="#325fb3" stroke-width="2"/>
+<polyline points="66,440.44 100,441.22 134,440.44 168,440.44 202,441.22 236,441.22 270,441.22" fill="none" stroke="#aa4b22" stroke-width="2"/>
+<text x="411" y="287">Width 8</text>
+<path d="M 336 442.0 h 204" stroke="#ddd"/>
+<path d="M 336 404.5 h 204" stroke="#ddd"/>
+<path d="M 336 367.0 h 204" stroke="#ddd"/>
+<path d="M 336 329.5 h 204" stroke="#ddd"/>
+<path d="M 336 292.0 h 204" stroke="#ddd"/>
+<text x="336" y="459" text-anchor="middle">0</text>
+<text x="370" y="459" text-anchor="middle">1</text>
+<text x="404" y="459" text-anchor="middle">2</text>
+<text x="438" y="459" text-anchor="middle">4</text>
+<text x="472" y="459" text-anchor="middle">8</text>
+<text x="506" y="459" text-anchor="middle">16</text>
+<text x="540" y="459" text-anchor="middle">32</text>
+<polyline points="336,385.75 370,399.03 404,392.00 438,389.66 472,386.53 506,386.53 540,384.97" fill="none" stroke="#147d73" stroke-width="2"/>
+<polyline points="336,385.75 370,399.03 404,388.88 438,389.66 472,389.66 506,386.53 540,384.19" fill="none" stroke="#325fb3" stroke-width="2"/>
+<polyline points="336,385.75 370,388.09 404,386.53 438,388.09 472,389.66 506,385.75 540,384.97" fill="none" stroke="#aa4b22" stroke-width="2"/>
+<text x="681" y="287">Width 32</text>
+<path d="M 606 442.0 h 204" stroke="#ddd"/>
+<path d="M 606 404.5 h 204" stroke="#ddd"/>
+<path d="M 606 367.0 h 204" stroke="#ddd"/>
+<path d="M 606 329.5 h 204" stroke="#ddd"/>
+<path d="M 606 292.0 h 204" stroke="#ddd"/>
+<text x="606" y="459" text-anchor="middle">0</text>
+<text x="640" y="459" text-anchor="middle">1</text>
+<text x="674" y="459" text-anchor="middle">2</text>
+<text x="708" y="459" text-anchor="middle">4</text>
+<text x="742" y="459" text-anchor="middle">8</text>
+<text x="776" y="459" text-anchor="middle">16</text>
+<text x="810" y="459" text-anchor="middle">32</text>
+<polyline points="606,387.31 640,399.81 674,394.34 708,389.66 742,389.66 776,389.66 810,389.66" fill="none" stroke="#147d73" stroke-width="2"/>
+<polyline points="606,387.31 640,399.81 674,392.78 708,390.44 742,388.88 776,390.44 810,388.09" fill="none" stroke="#325fb3" stroke-width="2"/>
+<polyline points="606,387.31 640,387.31 674,386.53 708,383.41 742,388.09 776,386.53 810,384.19" fill="none" stroke="#aa4b22" stroke-width="2"/>
+<text x="66" y="482">Paired calibration examples · FP32 messages</text>
+<path d="M 66 506 h 20" stroke="#147d73" stroke-width="2"/>
+<text x="91" y="510">Procrustes</text>
+<path d="M 200 506 h 20" stroke="#325fb3" stroke-width="2"/>
+<text x="225" y="510">Linear</text>
+<path d="M 334 506 h 20" stroke="#aa4b22" stroke-width="2"/>
+<text x="359" y="510">Nonlinear</text>
+</g></svg>
