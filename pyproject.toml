@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "latent-communication-protocol"
+version = "0.1.0"
+description = "Research prototypes for communication through learned latent messages"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = ["torch>=2.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+lcp-genesis = "lcp.genesis:main"
+
+[tool.setuptools.packages.find]
+include = ["lcp*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
