@@ -14,3 +14,17 @@
   counterfactual matches. At width 32 the untrained sender supported higher
   linear-probe accuracy than the trained sender. Three validation-selected
   epochs landed at the epoch cap. [Genesis-003 report](genesis-003.md)
+
+### Supplementary controls and protocol transfer
+
+- Crossed dataset split seeds 42–43 with model initialization seeds 101–105.
+  The one-hot identity and 32-dimensional Gaussian projection both achieved
+  perfect exact attribute edits. The trained width-32 sender lost 8.29
+  percentage points of exact edit accuracy relative to the same untrained
+  initialization with a matched linear readout.
+  [Supplementary controls](genesis-003-controls.md)
+- Evaluated 150 frozen compatibility cells and 4,320 adapter fits. Width-32
+  zero-shot transfer reached 1.09% exact accuracy. Orthogonal alignment
+  recovered 45.39% with 32 paired fitting examples and 12 labeled validation
+  examples. Reloaded all 30 pair checkpoints and reproduced every matrix cell.
+  [Genesis-004 report](genesis-004.md)

@@ -53,29 +53,34 @@ def loss(receiver, messages, scenes):
     return F.cross_entropy(receiver(messages).reshape(-1, NUM_VALUES), scenes.flatten())
 
 
-def probe(messages, scenes):
+def fit_probe(train, val, train_scenes, validation_scenes):
     """Fit ridge readouts on train and select regularization on validation."""
-    train, val, test = [F.pad(x.double(), (0, 1), value=1) for x in messages]
-    target = encode_scenes(scenes[0]).double()
+    train, val = [F.pad(x.double(), (0, 1), value=1) for x in (train, val)]
+    target = encode_scenes(train_scenes).double()
     penalty = torch.eye(train.shape[1], dtype=train.dtype)
     penalty[-1, -1] = 0
-
-    def decode(features, weights):
-        return (features @ weights).reshape(-1, NUM_ATTRIBUTES, NUM_VALUES).argmax(-1)
 
     candidates = []
     for alpha in (1e-4, 1e-2, 1.0, 100.0):
         weights = torch.linalg.solve(
             train.T @ train + alpha * penalty, train.T @ target
         )
-        validation_score = scores(decode(val, weights), scenes[1])["attribute_accuracy"]
+        predictions = (val @ weights).reshape(-1, NUM_ATTRIBUTES, NUM_VALUES).argmax(-1)
+        validation_score = scores(predictions, validation_scenes)["attribute_accuracy"]
         candidates.append((validation_score, alpha, weights))
     validation_score, alpha, weights = max(candidates, key=lambda row: row[0])
-    return {
-        "alpha": alpha,
-        "validation_attribute_accuracy": validation_score,
-        **scores(decode(test, weights), scenes[2]),
-    }
+
+    def logits(messages):
+        features = F.pad(messages.double(), (0, 1), value=1)
+        return (features @ weights).reshape(-1, NUM_ATTRIBUTES, NUM_VALUES)
+
+    return logits, {"alpha": alpha, "validation_attribute_accuracy": validation_score}
+
+
+def probe(messages, scenes):
+    train, val, test = messages
+    logits, selection = fit_probe(train, val, scenes[0], scenes[1])
+    return {**selection, **scores(predict(logits, test), scenes[2])}
 
 
 def pca(messages):
