@@ -15,7 +15,6 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
-
 NUM_VALUES = 4
 NUM_ATTRIBUTES = 3
 INPUT_DIM = NUM_VALUES * NUM_ATTRIBUTES
