@@ -1,0 +1,4052 @@
+{
+  "environment": {
+    "python": "3.15.2",
+    "torch": "2.15.0",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "threads": 1,
+    "deterministic": true
+  },
+  "seed": 601,
+  "epochs": 100,
+  "A": [
+    {
+      "agents": 2,
+      "task": "parity",
+      "single_agent_population_ceiling": [
+        0.5,
+        0.5
+      ],
+      "exhaustive_truth_table": true,
+      "train_count": 4,
+      "parameter_count": 1234,
+      "fixed_projection_parameter_count": 1218,
+      "controls": {
+        "symbolic": {
+          "correct": 4,
+          "count": 4,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.031250237952917814,
+          "payload_bits": 1,
+          "total_bits": 2
+        },
+        "oracle": {
+          "correct": 4,
+          "count": 4,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.031250237952917814,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "fixed_projection": {
+          "correct": 4,
+          "count": 4,
+          "accuracy": 1.0,
+          "batched_us_per_example": 6.687499990221113,
+          "payload_bits": 256,
+          "total_bits": 512
+        },
+        "learned": {
+          "correct": 4,
+          "count": 4,
+          "accuracy": 1.0,
+          "batched_us_per_example": 2.281249180668965,
+          "payload_bits": 256,
+          "total_bits": 512
+        },
+        "shuffled": {
+          "correct": 2,
+          "count": 4,
+          "accuracy": 0.5,
+          "batched_us_per_example": 1.8749997252598405,
+          "payload_bits": 256,
+          "total_bits": 512
+        },
+        "random": {
+          "correct": 2,
+          "count": 4,
+          "accuracy": 0.5,
+          "batched_us_per_example": 1.7394995666109025,
+          "payload_bits": 256,
+          "total_bits": 512
+        },
+        "dropout": {
+          "correct": 2,
+          "count": 4,
+          "accuracy": 0.5,
+          "batched_us_per_example": 1.7500005924375728,
+          "payload_bits": 256,
+          "total_bits": 256
+        },
+        "single_agent": {
+          "correct": 2,
+          "count": 4,
+          "accuracy": 0.5,
+          "batched_us_per_example": 1.7394995666109025,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "no_message": {
+          "correct": 2,
+          "count": 4,
+          "accuracy": 0.5,
+          "batched_us_per_example": 1.6980011423584074,
+          "payload_bits": 0,
+          "total_bits": 0
+        }
+      }
+    },
+    {
+      "agents": 2,
+      "task": "composition",
+      "single_agent_population_ceiling": [
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "exhaustive_truth_table": false,
+      "train_count": 24,
+      "parameter_count": 1331,
+      "fixed_projection_parameter_count": 1283,
+      "controls": {
+        "symbolic": {
+          "correct": 12,
+          "count": 12,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.010416745984305939,
+          "payload_bits": 3,
+          "total_bits": 6
+        },
+        "oracle": {
+          "correct": 12,
+          "count": 12,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.00691701037188371,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "fixed_projection": {
+          "correct": 0,
+          "count": 12,
+          "accuracy": 0.0,
+          "batched_us_per_example": 2.6979165947219976,
+          "payload_bits": 256,
+          "total_bits": 512
+        },
+        "learned": {
+          "correct": 4,
+          "count": 12,
+          "accuracy": 0.3333333333333333,
+          "batched_us_per_example": 0.9062502310068036,
+          "payload_bits": 256,
+          "total_bits": 512
+        },
+        "shuffled": {
+          "correct": 5,
+          "count": 12,
+          "accuracy": 0.4166666666666667,
+          "batched_us_per_example": 0.7534999895142391,
+          "payload_bits": 256,
+          "total_bits": 512
+        },
+        "random": {
+          "correct": 5,
+          "count": 12,
+          "accuracy": 0.4166666666666667,
+          "batched_us_per_example": 0.7395835079175109,
+          "payload_bits": 256,
+          "total_bits": 512
+        },
+        "dropout": {
+          "correct": 2,
+          "count": 12,
+          "accuracy": 0.16666666666666666,
+          "batched_us_per_example": 0.7222497515613213,
+          "payload_bits": 256,
+          "total_bits": 256
+        },
+        "single_agent": {
+          "correct": 2,
+          "count": 12,
+          "accuracy": 0.16666666666666666,
+          "batched_us_per_example": 0.7187500159488991,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "no_message": {
+          "correct": 3,
+          "count": 12,
+          "accuracy": 0.25,
+          "batched_us_per_example": 0.7083332699645931,
+          "payload_bits": 0,
+          "total_bits": 0
+        }
+      }
+    },
+    {
+      "agents": 3,
+      "task": "parity",
+      "single_agent_population_ceiling": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "exhaustive_truth_table": true,
+      "train_count": 8,
+      "parameter_count": 1746,
+      "fixed_projection_parameter_count": 1730,
+      "controls": {
+        "symbolic": {
+          "correct": 8,
+          "count": 8,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.015625118976458907,
+          "payload_bits": 1,
+          "total_bits": 3
+        },
+        "oracle": {
+          "correct": 8,
+          "count": 8,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.015625118976458907,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "fixed_projection": {
+          "correct": 8,
+          "count": 8,
+          "accuracy": 1.0,
+          "batched_us_per_example": 2.0260004021110944,
+          "payload_bits": 256,
+          "total_bits": 768
+        },
+        "learned": {
+          "correct": 8,
+          "count": 8,
+          "accuracy": 1.0,
+          "batched_us_per_example": 1.0937501428998075,
+          "payload_bits": 256,
+          "total_bits": 768
+        },
+        "shuffled": {
+          "correct": 6,
+          "count": 8,
+          "accuracy": 0.75,
+          "batched_us_per_example": 0.984375219559297,
+          "payload_bits": 256,
+          "total_bits": 768
+        },
+        "random": {
+          "correct": 4,
+          "count": 8,
+          "accuracy": 0.5,
+          "batched_us_per_example": 0.9687501005828381,
+          "payload_bits": 256,
+          "total_bits": 768
+        },
+        "dropout": {
+          "correct": 4,
+          "count": 8,
+          "accuracy": 0.5,
+          "batched_us_per_example": 0.9270006557926536,
+          "payload_bits": 256,
+          "total_bits": 512
+        },
+        "single_agent": {
+          "correct": 4,
+          "count": 8,
+          "accuracy": 0.5,
+          "batched_us_per_example": 1.0468756954651326,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "no_message": {
+          "correct": 4,
+          "count": 8,
+          "accuracy": 0.5,
+          "batched_us_per_example": 0.9010000212583691,
+          "payload_bits": 0,
+          "total_bits": 0
+        }
+      }
+    },
+    {
+      "agents": 3,
+      "task": "composition",
+      "single_agent_population_ceiling": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "exhaustive_truth_table": false,
+      "train_count": 144,
+      "parameter_count": 1843,
+      "fixed_projection_parameter_count": 1795,
+      "controls": {
+        "symbolic": {
+          "correct": 72,
+          "count": 72,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.002888858337731411,
+          "payload_bits": 3,
+          "total_bits": 9
+        },
+        "oracle": {
+          "correct": 72,
+          "count": 72,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.0011527340070137547,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "fixed_projection": {
+          "correct": 15,
+          "count": 72,
+          "accuracy": 0.20833333333333334,
+          "batched_us_per_example": 0.5451388965917027,
+          "payload_bits": 256,
+          "total_bits": 768
+        },
+        "learned": {
+          "correct": 20,
+          "count": 72,
+          "accuracy": 0.2777777777777778,
+          "batched_us_per_example": 0.2835694330214109,
+          "payload_bits": 256,
+          "total_bits": 768
+        },
+        "shuffled": {
+          "correct": 23,
+          "count": 72,
+          "accuracy": 0.3194444444444444,
+          "batched_us_per_example": 0.25636119163310567,
+          "payload_bits": 256,
+          "total_bits": 768
+        },
+        "random": {
+          "correct": 30,
+          "count": 72,
+          "accuracy": 0.4166666666666667,
+          "batched_us_per_example": 0.2575138245851526,
+          "payload_bits": 256,
+          "total_bits": 768
+        },
+        "dropout": {
+          "correct": 15,
+          "count": 72,
+          "accuracy": 0.20833333333333334,
+          "batched_us_per_example": 0.25405552150914446,
+          "payload_bits": 256,
+          "total_bits": 512
+        },
+        "single_agent": {
+          "correct": 23,
+          "count": 72,
+          "accuracy": 0.3194444444444444,
+          "batched_us_per_example": 0.250583373902676,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "no_message": {
+          "correct": 26,
+          "count": 72,
+          "accuracy": 0.3611111111111111,
+          "batched_us_per_example": 0.2488471485169915,
+          "payload_bits": 0,
+          "total_bits": 0
+        }
+      }
+    },
+    {
+      "agents": 5,
+      "task": "parity",
+      "single_agent_population_ceiling": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "exhaustive_truth_table": true,
+      "train_count": 32,
+      "parameter_count": 2770,
+      "fixed_projection_parameter_count": 2754,
+      "controls": {
+        "symbolic": {
+          "correct": 32,
+          "count": 32,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.01171883923234418,
+          "payload_bits": 1,
+          "total_bits": 5
+        },
+        "oracle": {
+          "correct": 32,
+          "count": 32,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.003906279744114727,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "fixed_projection": {
+          "correct": 32,
+          "count": 32,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.7981875569385011,
+          "payload_bits": 256,
+          "total_bits": 1280
+        },
+        "learned": {
+          "correct": 32,
+          "count": 32,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.5742188022850314,
+          "payload_bits": 256,
+          "total_bits": 1280
+        },
+        "shuffled": {
+          "correct": 16,
+          "count": 32,
+          "accuracy": 0.5,
+          "batched_us_per_example": 0.5494998731592204,
+          "payload_bits": 256,
+          "total_bits": 1280
+        },
+        "random": {
+          "correct": 19,
+          "count": 32,
+          "accuracy": 0.59375,
+          "batched_us_per_example": 0.5182189397601178,
+          "payload_bits": 256,
+          "total_bits": 1280
+        },
+        "dropout": {
+          "correct": 16,
+          "count": 32,
+          "accuracy": 0.5,
+          "batched_us_per_example": 0.4921876097796485,
+          "payload_bits": 256,
+          "total_bits": 1024
+        },
+        "single_agent": {
+          "correct": 16,
+          "count": 32,
+          "accuracy": 0.5,
+          "batched_us_per_example": 0.4830937996302964,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "no_message": {
+          "correct": 16,
+          "count": 32,
+          "accuracy": 0.5,
+          "batched_us_per_example": 0.46093737182673067,
+          "payload_bits": 0,
+          "total_bits": 0
+        }
+      }
+    },
+    {
+      "agents": 5,
+      "task": "composition",
+      "single_agent_population_ceiling": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "exhaustive_truth_table": false,
+      "train_count": 5184,
+      "parameter_count": 2867,
+      "fixed_projection_parameter_count": 2819,
+      "controls": {
+        "symbolic": {
+          "correct": 2592,
+          "count": 2592,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.00014467702755980468,
+          "payload_bits": 3,
+          "total_bits": 15
+        },
+        "oracle": {
+          "correct": 2592,
+          "count": 2592,
+          "accuracy": 1.0,
+          "batched_us_per_example": 0.00014467702755980468,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "fixed_projection": {
+          "correct": 1210,
+          "count": 2592,
+          "accuracy": 0.466820987654321,
+          "batched_us_per_example": 0.2843044001812455,
+          "payload_bits": 256,
+          "total_bits": 1280
+        },
+        "learned": {
+          "correct": 856,
+          "count": 2592,
+          "accuracy": 0.33024691358024694,
+          "batched_us_per_example": 0.10857098616579157,
+          "payload_bits": 256,
+          "total_bits": 1280
+        },
+        "shuffled": {
+          "correct": 822,
+          "count": 2592,
+          "accuracy": 0.31712962962962965,
+          "batched_us_per_example": 0.0979618062608355,
+          "payload_bits": 256,
+          "total_bits": 1280
+        },
+        "random": {
+          "correct": 847,
+          "count": 2592,
+          "accuracy": 0.32677469135802467,
+          "batched_us_per_example": 0.07431519945923894,
+          "payload_bits": 256,
+          "total_bits": 1280
+        },
+        "dropout": {
+          "correct": 836,
+          "count": 2592,
+          "accuracy": 0.32253086419753085,
+          "batched_us_per_example": 0.09119405688209183,
+          "payload_bits": 256,
+          "total_bits": 1024
+        },
+        "single_agent": {
+          "correct": 823,
+          "count": 2592,
+          "accuracy": 0.3175154320987654,
+          "batched_us_per_example": 0.06838348904968797,
+          "payload_bits": 0,
+          "total_bits": 0
+        },
+        "no_message": {
+          "correct": 823,
+          "count": 2592,
+          "accuracy": 0.3175154320987654,
+          "batched_us_per_example": 0.06791744038500726,
+          "payload_bits": 0,
+          "total_bits": 0
+        }
+      }
+    }
+  ],
+  "B": {
+    "agents": 5,
+    "heterogeneous": false,
+    "history": [
+      2.3796231746673584,
+      2.0011606216430664,
+      1.6218236684799194,
+      1.249082326889038,
+      0.8981685638427734,
+      0.5952634811401367,
+      0.37207308411598206,
+      0.24530979990959167,
+      0.20222792029380798,
+      0.21405000984668732,
+      0.2538001537322998,
+      0.30126839876174927,
+      0.3426796495914459,
+      0.37004274129867554,
+      0.380187064409256,
+      0.3734573721885681,
+      0.3524404466152191,
+      0.3209373354911804,
+      0.2831730246543884,
+      0.2431778907775879,
+      0.20431706309318542,
+      0.1689976155757904,
+      0.13859227299690247,
+      0.11356454342603683,
+      0.09371859580278397,
+      0.07847367227077484,
+      0.06708872318267822,
+      0.05880889296531677,
+      0.05294240638613701,
+      0.04888976737856865,
+      0.04614607244729996,
+      0.04429515451192856,
+      0.04299939423799515,
+      0.04199299216270447,
+      0.041075922548770905,
+      0.04010840877890587,
+      0.0390055775642395,
+      0.03772906959056854,
+      0.03627825528383255,
+      0.0346791073679924,
+      0.03297409415245056,
+      0.031212816014885902,
+      0.029444631189107895,
+      0.027713105082511902,
+      0.02605322375893593,
+      0.024490896612405777,
+      0.023042041808366776,
+      0.021715782582759857,
+      0.02051345817744732,
+      0.019432414323091507,
+      0.018466077744960785,
+      0.01760605350136757,
+      0.01684291660785675,
+      0.01616654545068741,
+      0.015567317605018616,
+      0.01503557339310646,
+      0.01456266175955534,
+      0.014141112565994263,
+      0.013763636350631714,
+      0.013423913158476353,
+      0.013116567395627499,
+      0.012836719863116741,
+      0.0125807523727417,
+      0.012344528920948505,
+      0.012125508859753609,
+      0.011921130120754242,
+      0.011729021556675434,
+      0.011547683738172054,
+      0.01137557253241539,
+      0.011211350560188293,
+      0.011053875088691711,
+      0.01090266089886427,
+      0.010756641626358032,
+      0.010615598410367966,
+      0.010478639975190163,
+      0.010345783084630966,
+      0.010216554626822472,
+      0.010090872645378113,
+      0.00996817834675312,
+      0.009848691523075104,
+      0.009732001461088657,
+      0.009618192911148071,
+      0.009506907314062119,
+      0.009398074820637703,
+      0.009292117320001125,
+      0.009188299998641014,
+      0.009086845442652702,
+      0.008987806737422943,
+      0.008890966884791851,
+      0.008796177804470062,
+      0.008703736588358879,
+      0.00861327350139618,
+      0.008524640463292599,
+      0.008438210934400558,
+      0.008353408426046371,
+      0.008270367980003357,
+      0.008189262822270393,
+      0.008109768852591515,
+      0.008032068610191345,
+      0.007955849170684814
+    ],
+    "runs": [
+      {
+        "split": "unseen_family",
+        "partners": "all_to_all",
+        "rounds": 5,
+        "controls": {
+          "learned": {
+            "correct": 64,
+            "count": 64,
+            "accuracy": 1.0,
+            "batched_us_per_example": 23.548828153252543,
+            "both_terminal_relations_correct": 1.0,
+            "payload_bits": 1280,
+            "total_bits": 128000
+          },
+          "no_message": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 21.05468752233719,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          },
+          "single_agent": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 21.290375002536166,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          },
+          "random": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 26.115890705113998,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 1280,
+            "total_bits": 128000
+          },
+          "shuffled": {
+            "correct": 29,
+            "count": 64,
+            "accuracy": 0.453125,
+            "batched_us_per_example": 22.88410939854657,
+            "both_terminal_relations_correct": 0.140625,
+            "payload_bits": 1280,
+            "total_bits": 128000
+          },
+          "dropout": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 24.760406290624815,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 1280,
+            "total_bits": 76800
+          },
+          "symbolic": {
+            "correct": 64,
+            "count": 64,
+            "accuracy": 1.0,
+            "batched_us_per_example": 23.20898443031183,
+            "both_terminal_relations_correct": 1.0,
+            "payload_bits": 40,
+            "total_bits": 4000
+          },
+          "fixed_projection": {
+            "correct": 31,
+            "count": 64,
+            "accuracy": 0.484375,
+            "batched_us_per_example": 24.802734401419002,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 640,
+            "total_bits": 64000
+          },
+          "oracle": {
+            "correct": 64,
+            "count": 64,
+            "accuracy": 1.0,
+            "batched_us_per_example": 4.795578092853248,
+            "both_terminal_relations_correct": 1.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          }
+        }
+      },
+      {
+        "split": "unseen_family",
+        "partners": "all_to_all",
+        "rounds": 8,
+        "controls": {
+          "learned": {
+            "correct": 64,
+            "count": 64,
+            "accuracy": 1.0,
+            "batched_us_per_example": 37.65949998069118,
+            "both_terminal_relations_correct": 1.0,
+            "payload_bits": 1280,
+            "total_bits": 204800
+          },
+          "no_message": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 33.51562497755367,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          },
+          "single_agent": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 30.74089067922614,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          },
+          "random": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 37.4381405663371,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 1280,
+            "total_bits": 204800
+          },
+          "shuffled": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 35.16862500418938,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 1280,
+            "total_bits": 204800
+          },
+          "dropout": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 36.17773438691074,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 1280,
+            "total_bits": 122880
+          },
+          "symbolic": {
+            "correct": 64,
+            "count": 64,
+            "accuracy": 1.0,
+            "batched_us_per_example": 35.683593750945874,
+            "both_terminal_relations_correct": 1.0,
+            "payload_bits": 40,
+            "total_bits": 6400
+          },
+          "fixed_projection": {
+            "correct": 28,
+            "count": 64,
+            "accuracy": 0.4375,
+            "batched_us_per_example": 35.94335942125326,
+            "both_terminal_relations_correct": 0.03125,
+            "payload_bits": 640,
+            "total_bits": 102400
+          },
+          "oracle": {
+            "correct": 64,
+            "count": 64,
+            "accuracy": 1.0,
+            "batched_us_per_example": 4.633453158930934,
+            "both_terminal_relations_correct": 1.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          }
+        }
+      },
+      {
+        "split": "longer_cyclic_family",
+        "partners": "all_to_all",
+        "rounds": 5,
+        "controls": {
+          "learned": {
+            "correct": 34,
+            "count": 64,
+            "accuracy": 0.53125,
+            "batched_us_per_example": 26.509765689297637,
+            "both_terminal_relations_correct": 0.0625,
+            "payload_bits": 1280,
+            "total_bits": 128000
+          },
+          "no_message": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 21.808593828609446,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          },
+          "single_agent": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 24.057937480392866,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          },
+          "random": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 24.83789057805552,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 1280,
+            "total_bits": 128000
+          },
+          "shuffled": {
+            "correct": 34,
+            "count": 64,
+            "accuracy": 0.53125,
+            "batched_us_per_example": 25.06509383692901,
+            "both_terminal_relations_correct": 0.109375,
+            "payload_bits": 1280,
+            "total_bits": 128000
+          },
+          "dropout": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 24.341796915905434,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 1280,
+            "total_bits": 76800
+          },
+          "symbolic": {
+            "correct": 34,
+            "count": 64,
+            "accuracy": 0.53125,
+            "batched_us_per_example": 25.085281322390074,
+            "both_terminal_relations_correct": 0.0625,
+            "payload_bits": 40,
+            "total_bits": 4000
+          },
+          "fixed_projection": {
+            "correct": 31,
+            "count": 64,
+            "accuracy": 0.484375,
+            "batched_us_per_example": 23.912109440971108,
+            "both_terminal_relations_correct": 0.015625,
+            "payload_bits": 640,
+            "total_bits": 64000
+          },
+          "oracle": {
+            "correct": 64,
+            "count": 64,
+            "accuracy": 1.0,
+            "batched_us_per_example": 5.347656269805157,
+            "both_terminal_relations_correct": 1.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          }
+        }
+      },
+      {
+        "split": "longer_cyclic_family",
+        "partners": "all_to_all",
+        "rounds": 8,
+        "controls": {
+          "learned": {
+            "correct": 64,
+            "count": 64,
+            "accuracy": 1.0,
+            "batched_us_per_example": 36.48959375368577,
+            "both_terminal_relations_correct": 1.0,
+            "payload_bits": 1280,
+            "total_bits": 204800
+          },
+          "no_message": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 32.70571869506966,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          },
+          "single_agent": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 31.023437486510375,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          },
+          "random": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 37.98371881202911,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 1280,
+            "total_bits": 204800
+          },
+          "shuffled": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 34.73437504908361,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 1280,
+            "total_bits": 204800
+          },
+          "dropout": {
+            "correct": 32,
+            "count": 64,
+            "accuracy": 0.5,
+            "batched_us_per_example": 36.44010939751752,
+            "both_terminal_relations_correct": 0.0,
+            "payload_bits": 1280,
+            "total_bits": 122880
+          },
+          "symbolic": {
+            "correct": 64,
+            "count": 64,
+            "accuracy": 1.0,
+            "batched_us_per_example": 34.940109344461234,
+            "both_terminal_relations_correct": 1.0,
+            "payload_bits": 40,
+            "total_bits": 6400
+          },
+          "fixed_projection": {
+            "correct": 28,
+            "count": 64,
+            "accuracy": 0.4375,
+            "batched_us_per_example": 36.04101561904827,
+            "both_terminal_relations_correct": 0.09375,
+            "payload_bits": 640,
+            "total_bits": 102400
+          },
+          "oracle": {
+            "correct": 64,
+            "count": 64,
+            "accuracy": 1.0,
+            "batched_us_per_example": 5.406250011219527,
+            "both_terminal_relations_correct": 1.0,
+            "payload_bits": 0,
+            "total_bits": 0
+          }
+        }
+      }
+    ],
+    "data_seeds": [
+      622,
+      623,
+      624
+    ],
+    "partner_seed": 625,
+    "parameter_count": 3
+  },
+  "C": [
+    {
+      "agents": 5,
+      "heterogeneous": false,
+      "history": [
+        3.0024757385253906,
+        2.7036149501800537,
+        2.4065465927124023,
+        1.2210959196090698,
+        1.8260626792907715,
+        1.5487850904464722,
+        1.2884842157363892,
+        0.3365324139595032,
+        0.8813087940216064,
+        0.7581435441970825,
+        0.6989038586616516,
+        0.4806239604949951,
+        0.7411074638366699,
+        0.7952805757522583,
+        0.8462592363357544,
+        0.7743295431137085,
+        0.894199013710022,
+        0.8872733116149902,
+        0.8652083277702332,
+        0.712449848651886,
+        0.7910079956054688,
+        0.7520729303359985,
+        0.7135252952575684,
+        0.47243574261665344,
+        0.6931471824645996,
+        0.6996091604232788,
+        0.7153081893920898,
+        0.26769864559173584,
+        0.7618502378463745,
+        0.784367561340332,
+        0.7975072860717773,
+        0.24043020606040955,
+        0.8059650659561157,
+        0.8008291721343994,
+        0.7861638069152832,
+        0.3089445233345032,
+        0.7514735460281372,
+        0.7347918748855591,
+        0.7038938403129578,
+        0.37501150369644165,
+        0.6988771557807922,
+        0.6948037147521973,
+        0.6931888461112976,
+        0.4199969470500946,
+        0.694398045539856,
+        0.6949628591537476,
+        0.6953213214874268,
+        0.443470299243927,
+        0.6940023303031921,
+        0.6932657957077026,
+        0.6931889057159424,
+        0.38074684143066406,
+        0.6960601210594177,
+        0.699500560760498,
+        0.7027422785758972,
+        0.32110530138015747,
+        0.7110576629638672,
+        0.7151710391044617,
+        0.7162646055221558,
+        0.3166794180870056,
+        0.7168974876403809,
+        0.7161999940872192,
+        0.7126808166503906,
+        0.28780269622802734,
+        0.7074746489524841,
+        0.7056465744972229,
+        0.702562689781189,
+        0.3619155287742615,
+        0.6989331841468811,
+        0.698041558265686,
+        0.6966893672943115,
+        0.37783631682395935,
+        0.6959002017974854,
+        0.6961427330970764,
+        0.6959403157234192,
+        0.36510568857192993,
+        0.6970529556274414,
+        0.6982851624488831,
+        0.6987349987030029,
+        0.3515419661998749,
+        0.701081395149231,
+        0.702731728553772,
+        0.702873945236206,
+        0.3797091245651245,
+        0.7035739421844482,
+        0.7038911581039429,
+        0.7025997042655945,
+        0.31964170932769775,
+        0.7019202709197998,
+        0.7022168636322021,
+        0.701129138469696,
+        0.3234497904777527,
+        0.7009393572807312,
+        0.7015228271484375,
+        0.7007715702056885,
+        0.33608874678611755,
+        0.7010107040405273,
+        0.7017115354537964,
+        0.7010188698768616,
+        0.347682923078537
+      ],
+      "runs": [
+        {
+          "split": "unseen_family",
+          "partners": "seen",
+          "rounds": 1,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.986984436072817,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.8320312114592525,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.7291562193786376,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 31,
+              "count": 64,
+              "accuracy": 0.484375,
+              "batched_us_per_example": 4.5540311930380994,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "shuffled": {
+              "correct": 31,
+              "count": 64,
+              "accuracy": 0.484375,
+              "batched_us_per_example": 4.1992187789219315,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.580718720921141,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 7680
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.1048124330700375,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 400
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.35937499787542,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 6400
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 4.882171879216912,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "seen",
+          "rounds": 2,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.1289063069125405,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.300124939822126,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.269531243357051,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 31,
+              "count": 64,
+              "accuracy": 0.484375,
+              "batched_us_per_example": 6.776687541787396,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "shuffled": {
+              "correct": 34,
+              "count": 64,
+              "accuracy": 0.53125,
+              "batched_us_per_example": 6.203781254043861,
+              "both_terminal_relations_correct": 0.109375,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.3886718610083335,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 15360
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.259109341044677,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 800
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.589843678739271,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 12800
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 4.61067190826725,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "seen",
+          "rounds": 4,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.108078186021885,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 8.707687470632663,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 8.617843718639051,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.437500006650225,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "shuffled": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 10.645187444424664,
+              "both_terminal_relations_correct": 0.171875,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 13.648437516167178,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 30720
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 13.479812423611293,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 40,
+              "total_bits": 1600
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.466156252026849,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 25600
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 4.679031349041907,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "seen",
+          "rounds": 8,
+          "controls": {
+            "learned": {
+              "correct": 58,
+              "count": 64,
+              "accuracy": 0.90625,
+              "batched_us_per_example": 18.940750010187912,
+              "both_terminal_relations_correct": 0.875,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 15.578781244585116,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 15.466140553144214,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 21.809906229464104,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "shuffled": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 19.225249957344204,
+              "both_terminal_relations_correct": 0.078125,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 20.202468704155763,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 61440
+            },
+            "symbolic": {
+              "correct": 58,
+              "count": 64,
+              "accuracy": 0.90625,
+              "batched_us_per_example": 19.445312545940396,
+              "both_terminal_relations_correct": 0.875,
+              "payload_bits": 40,
+              "total_bits": 3200
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 20.53646869626391,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 640,
+              "total_bits": 51200
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.259765657683602,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "held_out",
+          "rounds": 1,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.545578121906146,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.7044218288428965,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.5846406944983755,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.600265697263239,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "shuffled": {
+              "correct": 34,
+              "count": 64,
+              "accuracy": 0.53125,
+              "batched_us_per_example": 4.200515604679822,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.347656269805157,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 7680
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.018218760393211,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 400
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.292312496545492,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 6400
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 4.763015681419347,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "held_out",
+          "rounds": 2,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.325515528260439,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.601562520496373,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.492843797583191,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.045578172437672,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "shuffled": {
+              "correct": 37,
+              "count": 64,
+              "accuracy": 0.578125,
+              "batched_us_per_example": 6.151703018986154,
+              "both_terminal_relations_correct": 0.125,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 8.380218787351623,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 15360
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.449218742294761,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 800
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.61653132030915,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 12800
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 4.963546871294966,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "held_out",
+          "rounds": 4,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.815765671803092,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.602218821986753,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 8.843093723953643,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.89257818623446,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "shuffled": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 10.46484374001011,
+              "both_terminal_relations_correct": 0.234375,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.14257815718156,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 30720
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.641921903697948,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 40,
+              "total_bits": 1600
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.23242191169993,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 25600
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.716796863453055,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "held_out",
+          "rounds": 8,
+          "controls": {
+            "learned": {
+              "correct": 62,
+              "count": 64,
+              "accuracy": 0.96875,
+              "batched_us_per_example": 20.597656316567736,
+              "both_terminal_relations_correct": 0.890625,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 15.488281292164174,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 15.861984365983517,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 23.355468783847755,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "shuffled": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 19.541656229193904,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 20.41210939296434,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 61440
+            },
+            "symbolic": {
+              "correct": 62,
+              "count": 64,
+              "accuracy": 0.96875,
+              "batched_us_per_example": 18.595062556414632,
+              "both_terminal_relations_correct": 0.890625,
+              "payload_bits": 40,
+              "total_bits": 3200
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 20.238281308593287,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 640,
+              "total_bits": 51200
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.056640588918526,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "seen",
+          "rounds": 1,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.466796895030711,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.8099062749097357,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.687499997795385,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 4.514312536230136,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "shuffled": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.152999963480397,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.428390636552649,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 7680
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.102203092770651,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 400
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.265625079824531,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 6400
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.251953098195372,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "seen",
+          "rounds": 2,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.115890641922306,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.433593742054654,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.977859359518334,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.2727968927210895,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "shuffled": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 8.491531275467423,
+              "both_terminal_relations_correct": 0.078125,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 8.080078146122105,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 15360
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.3925781432772055,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 800
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.050140652609116,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 12800
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 6.020843784426688,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "seen",
+          "rounds": 4,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.447265594848432,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 9.330734428658616,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 9.237640597348218,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.423171824593737,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "shuffled": {
+              "correct": 27,
+              "count": 64,
+              "accuracy": 0.421875,
+              "batched_us_per_example": 10.876312558139034,
+              "both_terminal_relations_correct": 0.15625,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.252609394636238,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 30720
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.386062513134675,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 1600
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.539062484189344,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 640,
+              "total_bits": 25600
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.286453074404562,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "seen",
+          "rounds": 8,
+          "controls": {
+            "learned": {
+              "correct": 34,
+              "count": 64,
+              "accuracy": 0.53125,
+              "batched_us_per_example": 19.31965618950926,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 15.744796883154777,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 15.485671951864788,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 21.542968738685886,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "shuffled": {
+              "correct": 30,
+              "count": 64,
+              "accuracy": 0.46875,
+              "batched_us_per_example": 18.65949991497473,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 21.68750006603659,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 61440
+            },
+            "symbolic": {
+              "correct": 34,
+              "count": 64,
+              "accuracy": 0.53125,
+              "batched_us_per_example": 20.98892184676515,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 40,
+              "total_bits": 3200
+            },
+            "fixed_projection": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 22.277984385254967,
+              "both_terminal_relations_correct": 0.078125,
+              "payload_bits": 640,
+              "total_bits": 51200
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.233718752606364,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "held_out",
+          "rounds": 1,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.883453129878035,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.7610781191688147,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.7011718632129487,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 4.522781296145695,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "shuffled": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.318359401622729,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.506515663000755,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 7680
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.195953124508378,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 400
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.540359327620536,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 6400
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.417312536337704,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "held_out",
+          "rounds": 2,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.472656309597369,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.471999998007959,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.39453128567402,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.096999979694374,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "shuffled": {
+              "correct": 31,
+              "count": 64,
+              "accuracy": 0.484375,
+              "batched_us_per_example": 6.262359306674625,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.608718760820921,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 15360
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.241531309569837,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 800
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.692703095723118,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 12800
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.115234444019734,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "held_out",
+          "rounds": 4,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.464203114679549,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 8.699218710717105,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 8.720046935195569,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.43554686425341,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "shuffled": {
+              "correct": 28,
+              "count": 64,
+              "accuracy": 0.4375,
+              "batched_us_per_example": 10.432296903672977,
+              "both_terminal_relations_correct": 0.15625,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.61198428892385,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 30720
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.350265711167594,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 1600
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.072265579059604,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 640,
+              "total_bits": 25600
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.238281232777808,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "held_out",
+          "rounds": 8,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 22.213531224224425,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 17.308593669440597,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 18.33203123169369,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 23.563796844427998,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "shuffled": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 19.50910939285677,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 20.546875020954758,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 61440
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 20.66210936391144,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 3200
+            },
+            "fixed_projection": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 21.100906224091887,
+              "both_terminal_relations_correct": 0.0625,
+              "payload_bits": 640,
+              "total_bits": 51200
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.385406325331132,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        }
+      ],
+      "data_seeds": [
+        632,
+        633,
+        634
+      ],
+      "partner_seed": 635,
+      "parameter_count": 3
+    },
+    {
+      "agents": 5,
+      "heterogeneous": true,
+      "history": [
+        3.0024757385253906,
+        2.7036149501800537,
+        2.4065465927124023,
+        2.0065085887908936,
+        1.8245793581008911,
+        1.546584963798523,
+        1.2861346006393433,
+        0.8747265338897705,
+        0.8698855638504028,
+        0.7465269565582275,
+        0.6950666308403015,
+        0.5988523960113525,
+        0.7637686729431152,
+        0.8316985368728638,
+        0.8929173946380615,
+        0.8687403798103333,
+        0.9516871571540833,
+        0.9458624124526978,
+        0.9216291904449463,
+        0.8017609119415283,
+        0.8355635404586792,
+        0.7872813940048218,
+        0.7397661209106445,
+        0.5422669649124146,
+        0.6959340572357178,
+        0.6942916512489319,
+        0.7054322361946106,
+        0.33539602160453796,
+        0.750732421875,
+        0.775323748588562,
+        0.792327880859375,
+        0.28672975301742554,
+        0.8078492879867554,
+        0.8051038384437561,
+        0.7924304604530334,
+        0.3222261667251587,
+        0.7589442133903503,
+        0.7416026592254639,
+        0.7092223763465881,
+        0.37191978096961975,
+        0.7014164924621582,
+        0.6960640549659729,
+        0.6934473514556885,
+        0.41533732414245605,
+        0.6940973401069641,
+        0.6948757171630859,
+        0.6955409646034241,
+        0.4460742771625519,
+        0.6945630311965942,
+        0.6936162710189819,
+        0.6931812763214111,
+        0.38691139221191406,
+        0.6947827339172363,
+        0.6975814700126648,
+        0.700575590133667,
+        0.3237416744232178,
+        0.7090652585029602,
+        0.713667631149292,
+        0.7155814170837402,
+        0.3135513663291931,
+        0.717936098575592,
+        0.7179758548736572,
+        0.7149511575698853,
+        0.2795243263244629,
+        0.7101248502731323,
+        0.7082342505455017,
+        0.7048091888427734,
+        0.35449621081352234,
+        0.7004031538963318,
+        0.6991503834724426,
+        0.6974039077758789,
+        0.3737577199935913,
+        0.6960680484771729,
+        0.6960916519165039,
+        0.6957164406776428,
+        0.36499670147895813,
+        0.6964690685272217,
+        0.6975040435791016,
+        0.6978952288627625,
+        0.3523270785808563,
+        0.7001821994781494,
+        0.7018839120864868,
+        0.7022539973258972,
+        0.37846964597702026,
+        0.7034857869148254,
+        0.7040808200836182,
+        0.7030527591705322,
+        0.3153514266014099,
+        0.7027316093444824,
+        0.7031335234642029,
+        0.7020468711853027,
+        0.31839609146118164,
+        0.7017626762390137,
+        0.7022534012794495,
+        0.70135098695755,
+        0.3326703608036041,
+        0.7012813091278076,
+        0.7018227577209473,
+        0.7010095715522766,
+        0.3460772633552551
+      ],
+      "runs": [
+        {
+          "split": "unseen_family",
+          "partners": "seen",
+          "rounds": 1,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.0292968580833985,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.2617186863935785,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.141265662838123,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.014312478124339,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "shuffled": {
+              "correct": 31,
+              "count": 64,
+              "accuracy": 0.484375,
+              "batched_us_per_example": 4.50065624590934,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.681000061485975,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 7680
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.563156267067825,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 400
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.720703145721927,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 6400
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 4.873703119301354,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "seen",
+          "rounds": 2,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.567703053406149,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.69660937799199,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.640624976877007,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.268234412549646,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "shuffled": {
+              "correct": 34,
+              "count": 64,
+              "accuracy": 0.53125,
+              "batched_us_per_example": 6.6569061800692,
+              "both_terminal_relations_correct": 0.109375,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.83268751547439,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 15360
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.6067656234736205,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 800
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.180984425758652,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 12800
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 4.701171860688191,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "seen",
+          "rounds": 4,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.141281333948427,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 9.185546900880581,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 8.9374999561187,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.774734386766795,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "shuffled": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 15.430343751177134,
+              "both_terminal_relations_correct": 0.171875,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 13.137375049154798,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 30720
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.124343700430472,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 40,
+              "total_bits": 1600
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.518874998728279,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 25600
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.089187538942497,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "seen",
+          "rounds": 8,
+          "controls": {
+            "learned": {
+              "correct": 58,
+              "count": 64,
+              "accuracy": 0.90625,
+              "batched_us_per_example": 19.206374986424635,
+              "both_terminal_relations_correct": 0.875,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 15.902984273452603,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 16.00325003892067,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 22.546875015905243,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "shuffled": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 19.698562482517445,
+              "both_terminal_relations_correct": 0.078125,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 20.751953115905053,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 61440
+            },
+            "symbolic": {
+              "correct": 58,
+              "count": 64,
+              "accuracy": 0.90625,
+              "batched_us_per_example": 18.947906255561975,
+              "both_terminal_relations_correct": 0.875,
+              "payload_bits": 40,
+              "total_bits": 3200
+            },
+            "fixed_projection": {
+              "correct": 30,
+              "count": 64,
+              "accuracy": 0.46875,
+              "batched_us_per_example": 22.713531279805466,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 640,
+              "total_bits": 51200
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.007812433177605,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "held_out",
+          "rounds": 1,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.863921844844299,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.9700469187664567,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.893234406859847,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.723968800135481,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "shuffled": {
+              "correct": 34,
+              "count": 64,
+              "accuracy": 0.53125,
+              "batched_us_per_example": 4.587250032273005,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.859375050931703,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 7680
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.5891874833614565,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 400
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.680999950323894,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 6400
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 4.826171903005161,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "held_out",
+          "rounds": 2,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.783203045619302,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.804687470525096,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.507171860903327,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 8.482421890221303,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "shuffled": {
+              "correct": 37,
+              "count": 64,
+              "accuracy": 0.578125,
+              "batched_us_per_example": 6.61653120914707,
+              "both_terminal_relations_correct": 0.125,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.7994843650230905,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 15360
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.118484404600167,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 800
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.923187467895332,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 12800
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.067703227723541,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "held_out",
+          "rounds": 4,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.79101559753326,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 9.01235944184009,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.22331252645381,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.903640597665799,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "shuffled": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 10.441406288919097,
+              "both_terminal_relations_correct": 0.234375,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.181640613562195,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 30720
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.79167190912267,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 40,
+              "total_bits": 1600
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.585281297106121,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 25600
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 4.811203098142869,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "unseen_family",
+          "partners": "held_out",
+          "rounds": 8,
+          "controls": {
+            "learned": {
+              "correct": 62,
+              "count": 64,
+              "accuracy": 0.96875,
+              "batched_us_per_example": 19.197265601178515,
+              "both_terminal_relations_correct": 0.890625,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 16.21940623408591,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 15.847656300138624,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 23.272140538210806,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "shuffled": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 19.723953073480516,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 21.651703150382673,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 61440
+            },
+            "symbolic": {
+              "correct": 62,
+              "count": 64,
+              "accuracy": 0.96875,
+              "batched_us_per_example": 19.085937537965947,
+              "both_terminal_relations_correct": 0.890625,
+              "payload_bits": 40,
+              "total_bits": 3200
+            },
+            "fixed_projection": {
+              "correct": 31,
+              "count": 64,
+              "accuracy": 0.484375,
+              "batched_us_per_example": 21.067046873213258,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 640,
+              "total_bits": 51200
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 4.829421868635109,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "seen",
+          "rounds": 1,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.6874999952706276,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.026046894978208,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.133468678446661,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.928390694658447,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "shuffled": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.4485781245384715,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.6621094017828,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 7680
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.3457031324578566,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 400
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.592437562678242,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 6400
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.36914069471095,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "seen",
+          "rounds": 2,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.379562478286971,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.65300001653668,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.556640644499566,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.064453143357241,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "shuffled": {
+              "correct": 33,
+              "count": 64,
+              "accuracy": 0.515625,
+              "batched_us_per_example": 6.915375024618697,
+              "both_terminal_relations_correct": 0.078125,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.751953148726898,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 15360
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.541656262015749,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 800
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.014328048171592,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 12800
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.306640673552465,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "seen",
+          "rounds": 4,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.947265650429472,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 9.085281249099353,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 9.308593689638656,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.717453046207083,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "shuffled": {
+              "correct": 27,
+              "count": 64,
+              "accuracy": 0.421875,
+              "batched_us_per_example": 10.871734389183985,
+              "both_terminal_relations_correct": 0.15625,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.17773433381808,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 30720
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.626296898408327,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 1600
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.395187470952806,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 25600
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.374343686526117,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "seen",
+          "rounds": 8,
+          "controls": {
+            "learned": {
+              "correct": 34,
+              "count": 64,
+              "accuracy": 0.53125,
+              "batched_us_per_example": 19.34310932938388,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 15.861984365983517,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 15.703781173215248,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 23.48307816646411,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "shuffled": {
+              "correct": 30,
+              "count": 64,
+              "accuracy": 0.46875,
+              "batched_us_per_example": 21.47917189176951,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 21.65560931643995,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 61440
+            },
+            "symbolic": {
+              "correct": 34,
+              "count": 64,
+              "accuracy": 0.53125,
+              "batched_us_per_example": 19.52017191797495,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 40,
+              "total_bits": 3200
+            },
+            "fixed_projection": {
+              "correct": 30,
+              "count": 64,
+              "accuracy": 0.46875,
+              "batched_us_per_example": 20.62825001303281,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 640,
+              "total_bits": 51200
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.177078151064052,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "held_out",
+          "rounds": 1,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.717453066405142,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.013671969005372,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 3.9290312088269275,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 31,
+              "count": 64,
+              "accuracy": 0.484375,
+              "batched_us_per_example": 4.808593757843482,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "shuffled": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.440749989953474,
+              "both_terminal_relations_correct": 0.03125,
+              "payload_bits": 1280,
+              "total_bits": 12800
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.676421892530925,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 7680
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.462890728973434,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 400
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 4.617187528310751,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 6400
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.15299996095564,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "held_out",
+          "rounds": 2,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.545578116856632,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.643875056193792,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 5.630203190776228,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.1601563149670255,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "shuffled": {
+              "correct": 31,
+              "count": 64,
+              "accuracy": 0.484375,
+              "batched_us_per_example": 6.535156217069016,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 1280,
+              "total_bits": 25600
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 7.589187475787185,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 15360
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.451828085118905,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 800
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 6.8274688374003745,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 12800
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.4160157105798135,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "held_out",
+          "rounds": 4,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 11.54426558969135,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 9.222000016961829,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 9.033859328155813,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.179687473690137,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "shuffled": {
+              "correct": 28,
+              "count": 64,
+              "accuracy": 0.4375,
+              "batched_us_per_example": 10.943359370685357,
+              "both_terminal_relations_correct": 0.15625,
+              "payload_bits": 1280,
+              "total_bits": 51200
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 12.208328143969993,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 30720
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 10.608078127916087,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 1600
+            },
+            "fixed_projection": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 13.857421890861588,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 640,
+              "total_bits": 25600
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.6621094017828,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        },
+        {
+          "split": "longer_cyclic_family",
+          "partners": "held_out",
+          "rounds": 8,
+          "controls": {
+            "learned": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 21.216140680735407,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "no_message": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 17.593749930711056,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "single_agent": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 16.3385311680031,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            },
+            "random": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 22.09179683632101,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "shuffled": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 19.22720309721626,
+              "both_terminal_relations_correct": 0.015625,
+              "payload_bits": 1280,
+              "total_bits": 102400
+            },
+            "dropout": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 22.667968778478098,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 1280,
+              "total_bits": 61440
+            },
+            "symbolic": {
+              "correct": 32,
+              "count": 64,
+              "accuracy": 0.5,
+              "batched_us_per_example": 19.639312540675746,
+              "both_terminal_relations_correct": 0.0,
+              "payload_bits": 40,
+              "total_bits": 3200
+            },
+            "fixed_projection": {
+              "correct": 31,
+              "count": 64,
+              "accuracy": 0.484375,
+              "batched_us_per_example": 20.585281163221225,
+              "both_terminal_relations_correct": 0.046875,
+              "payload_bits": 640,
+              "total_bits": 51200
+            },
+            "oracle": {
+              "correct": 64,
+              "count": 64,
+              "accuracy": 1.0,
+              "batched_us_per_example": 5.395828111431911,
+              "both_terminal_relations_correct": 1.0,
+              "payload_bits": 0,
+              "total_bits": 0
+            }
+          }
+        }
+      ],
+      "data_seeds": [
+        632,
+        633,
+        634
+      ],
+      "partner_seed": 635,
+      "parameter_count": 57
+    }
+  ]
+}

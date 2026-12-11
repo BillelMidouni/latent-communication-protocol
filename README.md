@@ -37,6 +37,7 @@ Training emits per-epoch JSON lines plus a final JSON summary. CPU is supported.
 - [Genesis-003 supplementary controls](research/genesis-003-controls.md)
 - [Genesis-004 — Protocol Transfer](research/genesis-004.md)
 - [Genesis-005 — Shared Neural Communication](research/genesis-005.md)
+- [Genesis-006 — Collaborative Intelligence](research/genesis-006.md)
 - [Cortex-001 — Neural Reasoning](research/cortex-001.md)
 - [Research journal](research/journal.md)
 
@@ -45,7 +46,8 @@ It saves metrics, PCA plots and checkpoints under `outputs/genesis-003/`.
 For a smaller run, pass `--dimensions 8 --seeds 42`. Run the supplementary
 controls with `python -m lcp.genesis003_controls` and the transfer sweep with
 `python -m lcp.genesis004`. Run the Genesis-005 population sweep with
-`python -m lcp.genesis005`.
+`python -m lcp.genesis005`. Run the collaborative experiments with
+`python -m lcp.genesis006`.
 
 Run the separate Cortex experiment with `python -m lcp.cortex.experiment`.
 It saves model checkpoints, activation snapshots and diagnostic metrics under
@@ -70,8 +72,7 @@ research/
 
 ## Next experiments
 
-1. **Genesis-005 — Shared Neural Communication.** Train a population of senders and receivers with randomized partners. Measure frozen compatibility on held-out pairings and newly introduced agents. Report results from shared training conventions and independent zero-shot transfers separately, alongside calibration and bandwidth.
-2. **Genesis-006 — Collaborative Intelligence.** Give each agent partial information and test whether learned non-linguistic messages improve joint task success under communication constraints.
+**Genesis-007 — Real Neural Communication.** Test private-evidence transfer between frozen pretrained language models through binary latent messages.
 
 The [research roadmap](research/roadmap.md) defines the experiment controls and modular Python framework. The [research hypotheses](research/hypotheses.md) specify what evidence would support each claim.
 
