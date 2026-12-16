@@ -9,7 +9,7 @@ description = "Research prototypes for communication through learned latent mess
 readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
-dependencies = ["torch>=2.2"]
+dependencies = ["torch>=2.2", "numpy>=1.26"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.6"]
