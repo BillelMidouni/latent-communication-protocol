@@ -71,3 +71,14 @@
 - Evaluated receivers introduced after population training, ran the Genesis-004
   calibration methods on prespecified edges, and compared FP32 and FP16
   payloads. [Genesis-005 report](genesis-005.md)
+
+### Genesis-006 collaborative experiments
+
+- Learned channels fit the parity truth tables for two, three and five
+  agents. Held-out permutation compositions stayed near the exact
+  single-agent population ceiling. The symbolic baseline solved all cases.
+- An explicit distributed frontier solved held-out five-hop graphs with
+  enough communication. Cutting the channel brought accuracy back to
+  chance. Longer chains remained near chance under the tested ring budgets.
+  The fixed symbolic frontier matched the learned gates.
+  [Genesis-006 report](genesis-006.md)
