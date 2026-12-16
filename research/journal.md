@@ -43,3 +43,31 @@
   and probe metrics. Reloaded the checkpoints and reproduced every saved
   attention, residual and logit snapshot.
   [Cortex-001 report](cortex-001.md)
+
+### Research priority clarification
+
+- Set native, non-linguistic communication between AI agents as LCP's primary
+  objective. Allocate approximately 70% of research effort to neural
+  communication and 30% to mechanistic interpretability and reasoning. Cortex
+  will investigate which intermediate neural states support communication
+  and distributed reasoning.
+- Prioritize Genesis-005 population training with randomized partners.
+  Evaluate frozen held-out pairings, newcomers, independent zero-shot swaps,
+  calibration and bandwidth. Treat shared training conventions and spontaneous
+  interoperability as separate experimental questions.
+- Follow with Genesis-006 tasks that require agents to pool complementary
+  private observations through learned messages. The planned Python framework
+  will support multiple message types, model adapters and reasoning-state
+  exchange. These entries record planned research.
+  [Roadmap](roadmap.md) · [Hypotheses](hypotheses.md)
+
+### Genesis-005 population sweep
+
+- Completed all 18 width, split and seed groups across five training conditions.
+  At width 32, the combined alignment losses reached 72.08% exact accuracy on
+  frozen held-out population pairings. Independent zero-shot swaps reached
+  0.52%. Both the fixed symbolic code and the Gaussian projection with a
+  fitted linear readout reached 100% at that width.
+- Evaluated receivers introduced after population training, ran the Genesis-004
+  calibration methods on prespecified edges, and compared FP32 and FP16
+  payloads. [Genesis-005 report](genesis-005.md)

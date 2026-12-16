@@ -1,8 +1,8 @@
 # LCP — Latent Communication Protocol
 
-**Experimental research on learned communication between artificial agents, without an intermediate natural-language message.**
+**LCP develops a native communication protocol for multiple AI agents that exchange learned messages directly, without intermediate translation into human language.**
 
-> Research prototype, not an established interoperability standard. A successful sender–receiver experiment does **not** by itself demonstrate a universal conceptual language or communication between independently trained large language models.
+Allocate approximately 70% of research effort to neural communication and 30% to mechanistic interpretability and neural reasoning. Cortex supports LCP by investigating which intermediate neural states are useful for communication and distributed reasoning.
 
 ## Research question
 
@@ -27,7 +27,7 @@ Training emits per-epoch JSON lines plus a final JSON summary. CPU is supported.
 - **No-message receiver**: the training-set attribute modes, evaluated on the held-out test split.
 - **Untrained sender–receiver**: measured before optimization.
 - **Learned continuous message**: trained jointly, evaluated on held-out compositions of attributes.
-- **Not yet implemented**: text-based LLM communication, independently trained receivers, other model families, timing/energy benchmarks.
+- **Protocol transfer**: Genesis-004 evaluated frozen swaps between independently trained pairs and measured transfer after calibration.
 - A low attribute error only establishes success on the synthetic task. It does not imply semantic universality, absence of shortcuts, or transfer across architectures.
 
 ## Experiment results
@@ -36,6 +36,7 @@ Training emits per-epoch JSON lines plus a final JSON summary. CPU is supported.
 - [Genesis-003 — Neural Language Discovery](research/genesis-003.md)
 - [Genesis-003 supplementary controls](research/genesis-003-controls.md)
 - [Genesis-004 — Protocol Transfer](research/genesis-004.md)
+- [Genesis-005 — Shared Neural Communication](research/genesis-005.md)
 - [Cortex-001 — Neural Reasoning](research/cortex-001.md)
 - [Research journal](research/journal.md)
 
@@ -43,7 +44,8 @@ Run the complete Genesis-003 CPU sweep with `python -m lcp.genesis003`.
 It saves metrics, PCA plots and checkpoints under `outputs/genesis-003/`.
 For a smaller run, pass `--dimensions 8 --seeds 42`. Run the supplementary
 controls with `python -m lcp.genesis003_controls` and the transfer sweep with
-`python -m lcp.genesis004`.
+`python -m lcp.genesis004`. Run the Genesis-005 population sweep with
+`python -m lcp.genesis005`.
 
 Run the separate Cortex experiment with `python -m lcp.cortex.experiment`.
 It saves model checkpoints, activation snapshots and diagnostic metrics under
@@ -55,10 +57,12 @@ It saves model checkpoints, activation snapshots and diagnostic metrics under
 lcp/
   genesis.py       # data, sender, receiver, training, evaluation
   genesis003.py    # checkpoint selection and latent-channel diagnostics
+  genesis005.py    # population training and frozen compatibility
 tests/
   test_genesis.py
 research/
   hypotheses.md
+  roadmap.md
   literature_review.md
 .github/workflows/
   ci.yml
@@ -66,11 +70,10 @@ research/
 
 ## Next experiments
 
-1. Measure compositional generalization with multiple seeds and confidence intervals.
-2. Run channel-width and noise ablations; compare learned and non-learned baselines at equal bandwidth.
-3. Freeze the sender and train a new receiver, then test cross-seed protocol transfer.
-4. Introduce relations, causal tasks, and independently trained model adapters.
-5. Investigate representation alignment before claiming model-independent communication.
+1. **Genesis-005 — Shared Neural Communication.** Train a population of senders and receivers with randomized partners. Measure frozen compatibility on held-out pairings and newly introduced agents. Report results from shared training conventions and independent zero-shot transfers separately, alongside calibration and bandwidth.
+2. **Genesis-006 — Collaborative Intelligence.** Give each agent partial information and test whether learned non-linguistic messages improve joint task success under communication constraints.
+
+The [research roadmap](research/roadmap.md) defines the experiment controls and modular Python framework. The [research hypotheses](research/hypotheses.md) specify what evidence would support each claim.
 
 ## Reproducibility
 
