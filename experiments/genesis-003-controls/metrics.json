@@ -1,0 +1,3864 @@
+{
+  "environment": {
+    "python": "3.15.2",
+    "torch": "2.15.0",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "threads": 1,
+    "deterministic": true
+  },
+  "epochs": 300,
+  "records": [
+    {
+      "split_seed": 42,
+      "model_seed": null,
+      "architecture_width": null,
+      "conditions": {
+        "one_hot_identity": {
+          "width": 12,
+          "readout": {
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.9955120086669922,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.033203125,
+              "unchanged_attribute_accuracy": 0.8984375,
+              "exact_scene_accuracy": 0.029296875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 101,
+      "architecture_width": 4,
+      "selected_epoch": 40,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6944444179534912,
+            "attribute_accuracy": 0.6666666865348816,
+            "exact_scene_accuracy": 0.3125
+          },
+          "distance": {
+            "pearson": 0.44638150930404663,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.65625,
+              "unchanged_attribute_accuracy": 0.6875,
+              "exact_scene_accuracy": 0.3125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.20166015625,
+              "unchanged_attribute_accuracy": 0.42578125,
+              "exact_scene_accuracy": 0.0498046875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0625,
+              "unchanged_attribute_accuracy": 0.6875,
+              "exact_scene_accuracy": 0.0625
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.5277777910232544,
+            "attribute_accuracy": 0.5625,
+            "exact_scene_accuracy": 0.25
+          },
+          "distance": {
+            "pearson": 0.23490077257156372,
+            "permutation_p": 0.007,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.46875,
+              "unchanged_attribute_accuracy": 0.46875,
+              "exact_scene_accuracy": 0.125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.17822265625,
+              "unchanged_attribute_accuracy": 0.424072265625,
+              "exact_scene_accuracy": 0.0390625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.09375,
+              "unchanged_attribute_accuracy": 0.484375,
+              "exact_scene_accuracy": 0.03125
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.4166666567325592,
+            "attribute_accuracy": 0.5625,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.3251783847808838,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.5,
+              "unchanged_attribute_accuracy": 0.453125,
+              "exact_scene_accuracy": 0.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.142578125,
+              "unchanged_attribute_accuracy": 0.359619140625,
+              "exact_scene_accuracy": 0.0
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.09375,
+              "unchanged_attribute_accuracy": 0.46875,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 102,
+      "architecture_width": 4,
+      "selected_epoch": 42,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6666666865348816,
+            "attribute_accuracy": 0.5833333134651184,
+            "exact_scene_accuracy": 0.1875
+          },
+          "distance": {
+            "pearson": 0.5293476581573486,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.59375,
+              "unchanged_attribute_accuracy": 0.5625,
+              "exact_scene_accuracy": 0.1875
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.17138671875,
+              "unchanged_attribute_accuracy": 0.494384765625,
+              "exact_scene_accuracy": 0.05615234375
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.125,
+              "unchanged_attribute_accuracy": 0.5625,
+              "exact_scene_accuracy": 0.09375
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.3611111044883728,
+            "attribute_accuracy": 0.6041666865348816,
+            "exact_scene_accuracy": 0.3125
+          },
+          "distance": {
+            "pearson": 0.30622532963752747,
+            "permutation_p": 0.002,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.75,
+              "unchanged_attribute_accuracy": 0.640625,
+              "exact_scene_accuracy": 0.25
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.158203125,
+              "unchanged_attribute_accuracy": 0.5458984375,
+              "exact_scene_accuracy": 0.05126953125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.09375,
+              "unchanged_attribute_accuracy": 0.640625,
+              "exact_scene_accuracy": 0.03125
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.5277777910232544,
+            "attribute_accuracy": 0.5833333134651184,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.46464136242866516,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.5,
+              "unchanged_attribute_accuracy": 0.5,
+              "exact_scene_accuracy": 0.03125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.12841796875,
+              "unchanged_attribute_accuracy": 0.4169921875,
+              "exact_scene_accuracy": 0.0029296875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.125,
+              "unchanged_attribute_accuracy": 0.484375,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 103,
+      "architecture_width": 4,
+      "selected_epoch": 36,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.5,
+            "attribute_accuracy": 0.625,
+            "exact_scene_accuracy": 0.1875
+          },
+          "distance": {
+            "pearson": 0.39943602681159973,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.78125,
+              "unchanged_attribute_accuracy": 0.53125,
+              "exact_scene_accuracy": 0.15625
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.154296875,
+              "unchanged_attribute_accuracy": 0.336181640625,
+              "exact_scene_accuracy": 0.00244140625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0625,
+              "unchanged_attribute_accuracy": 0.53125,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 0.4444444477558136,
+            "attribute_accuracy": 0.5,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.3304840326309204,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.53125,
+              "unchanged_attribute_accuracy": 0.484375,
+              "exact_scene_accuracy": 0.09375
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.20654296875,
+              "unchanged_attribute_accuracy": 0.4208984375,
+              "exact_scene_accuracy": 0.0302734375
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.15625,
+              "unchanged_attribute_accuracy": 0.5625,
+              "exact_scene_accuracy": 0.0625
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 100.0,
+            "validation_attribute_accuracy": 0.4722222089767456,
+            "attribute_accuracy": 0.3541666567325592,
+            "exact_scene_accuracy": 0.0625
+          },
+          "distance": {
+            "pearson": 0.2825835943222046,
+            "permutation_p": 0.002,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.34375,
+              "unchanged_attribute_accuracy": 0.296875,
+              "exact_scene_accuracy": 0.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.060546875,
+              "unchanged_attribute_accuracy": 0.267578125,
+              "exact_scene_accuracy": 0.0
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03125,
+              "unchanged_attribute_accuracy": 0.265625,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 104,
+      "architecture_width": 4,
+      "selected_epoch": 27,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 4,
+          "readout": {
+            "alpha": 1.0,
+            "validation_attribute_accuracy": 0.4444444477558136,
+            "attribute_accuracy": 0.5625,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.5544511675834656,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.53125,
+              "unchanged_attribute_accuracy": 0.484375,
+              "exact_scene_accuracy": 0.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1328125,
+              "unchanged_attribute_accuracy": 0.393798828125,
+              "exact_scene_accuracy": 0.00048828125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0625,
+              "unchanged_attribute_accuracy": 0.484375,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.5,
+            "attribute_accuracy": 0.5,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.4329144358634949,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.46875,
+              "unchanged_attribute_accuracy": 0.53125,
+              "exact_scene_accuracy": 0.125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1591796875,
+              "unchanged_attribute_accuracy": 0.44384765625,
+              "exact_scene_accuracy": 0.01513671875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.125,
+              "unchanged_attribute_accuracy": 0.546875,
+              "exact_scene_accuracy": 0.03125
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 1.0,
+            "validation_attribute_accuracy": 0.4722222089767456,
+            "attribute_accuracy": 0.6041666865348816,
+            "exact_scene_accuracy": 0.25
+          },
+          "distance": {
+            "pearson": 0.3338859975337982,
+            "permutation_p": 0.002,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.5625,
+              "unchanged_attribute_accuracy": 0.53125,
+              "exact_scene_accuracy": 0.09375
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.13818359375,
+              "unchanged_attribute_accuracy": 0.421875,
+              "exact_scene_accuracy": 0.017578125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03125,
+              "unchanged_attribute_accuracy": 0.59375,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 105,
+      "architecture_width": 4,
+      "selected_epoch": 35,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.5277777910232544,
+            "attribute_accuracy": 0.5625,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.3927096426486969,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.625,
+              "unchanged_attribute_accuracy": 0.46875,
+              "exact_scene_accuracy": 0.03125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.17578125,
+              "unchanged_attribute_accuracy": 0.446044921875,
+              "exact_scene_accuracy": 0.02294921875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.09375,
+              "unchanged_attribute_accuracy": 0.46875,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.4444444477558136,
+            "attribute_accuracy": 0.4375,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.19159473478794098,
+            "permutation_p": 0.022,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.5,
+              "unchanged_attribute_accuracy": 0.296875,
+              "exact_scene_accuracy": 0.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.21923828125,
+              "unchanged_attribute_accuracy": 0.273193359375,
+              "exact_scene_accuracy": 0.00439453125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.09375,
+              "unchanged_attribute_accuracy": 0.359375,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.4722222089767456,
+            "attribute_accuracy": 0.6458333134651184,
+            "exact_scene_accuracy": 0.1875
+          },
+          "distance": {
+            "pearson": 0.30500590801239014,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.5,
+              "unchanged_attribute_accuracy": 0.5,
+              "exact_scene_accuracy": 0.09375
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.11865234375,
+              "unchanged_attribute_accuracy": 0.383056640625,
+              "exact_scene_accuracy": 0.01171875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0625,
+              "unchanged_attribute_accuracy": 0.546875,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 101,
+      "architecture_width": 8,
+      "selected_epoch": 36,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 0.9375,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.5245649814605713,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.875,
+              "unchanged_attribute_accuracy": 0.890625,
+              "exact_scene_accuracy": 0.78125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.2080078125,
+              "unchanged_attribute_accuracy": 0.424560546875,
+              "exact_scene_accuracy": 0.01806640625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03125,
+              "unchanged_attribute_accuracy": 0.890625,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.7777777910232544,
+            "attribute_accuracy": 0.7708333134651184,
+            "exact_scene_accuracy": 0.5
+          },
+          "distance": {
+            "pearson": 0.35668647289276123,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.59375,
+              "unchanged_attribute_accuracy": 0.5625,
+              "exact_scene_accuracy": 0.15625
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1025390625,
+              "unchanged_attribute_accuracy": 0.481689453125,
+              "exact_scene_accuracy": 0.025390625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03125,
+              "unchanged_attribute_accuracy": 0.6875,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.75,
+            "attribute_accuracy": 0.75,
+            "exact_scene_accuracy": 0.3125
+          },
+          "distance": {
+            "pearson": 0.4627186357975006,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.65625,
+              "unchanged_attribute_accuracy": 0.640625,
+              "exact_scene_accuracy": 0.25
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.08544921875,
+              "unchanged_attribute_accuracy": 0.4892578125,
+              "exact_scene_accuracy": 0.01416015625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.65625,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 102,
+      "architecture_width": 8,
+      "selected_epoch": 44,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.9722222089767456,
+            "attribute_accuracy": 0.9583333134651184,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.5265308618545532,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 0.96875,
+              "exact_scene_accuracy": 0.9375
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.15576171875,
+              "unchanged_attribute_accuracy": 0.4677734375,
+              "exact_scene_accuracy": 0.03125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.96875,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6388888955116272,
+            "attribute_accuracy": 0.6666666865348816,
+            "exact_scene_accuracy": 0.25
+          },
+          "distance": {
+            "pearson": 0.4626820385456085,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.71875,
+              "unchanged_attribute_accuracy": 0.703125,
+              "exact_scene_accuracy": 0.28125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.130859375,
+              "unchanged_attribute_accuracy": 0.530029296875,
+              "exact_scene_accuracy": 0.025390625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.09375,
+              "unchanged_attribute_accuracy": 0.640625,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6666666865348816,
+            "attribute_accuracy": 0.75,
+            "exact_scene_accuracy": 0.375
+          },
+          "distance": {
+            "pearson": 0.5321639180183411,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.875,
+              "unchanged_attribute_accuracy": 0.734375,
+              "exact_scene_accuracy": 0.40625
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.111328125,
+              "unchanged_attribute_accuracy": 0.514404296875,
+              "exact_scene_accuracy": 0.0263671875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.734375,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 103,
+      "architecture_width": 8,
+      "selected_epoch": 28,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.8611111044883728,
+            "attribute_accuracy": 0.875,
+            "exact_scene_accuracy": 0.625
+          },
+          "distance": {
+            "pearson": 0.5730047225952148,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.9375,
+              "unchanged_attribute_accuracy": 0.8125,
+              "exact_scene_accuracy": 0.5625
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1181640625,
+              "unchanged_attribute_accuracy": 0.525390625,
+              "exact_scene_accuracy": 0.02783203125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.8125,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6944444179534912,
+            "attribute_accuracy": 0.7708333134651184,
+            "exact_scene_accuracy": 0.375
+          },
+          "distance": {
+            "pearson": 0.49165642261505127,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.875,
+              "unchanged_attribute_accuracy": 0.6875,
+              "exact_scene_accuracy": 0.46875
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.18603515625,
+              "unchanged_attribute_accuracy": 0.4755859375,
+              "exact_scene_accuracy": 0.05126953125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.09375,
+              "unchanged_attribute_accuracy": 0.71875,
+              "exact_scene_accuracy": 0.0625
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.7222222089767456,
+            "attribute_accuracy": 0.7708333134651184,
+            "exact_scene_accuracy": 0.4375
+          },
+          "distance": {
+            "pearson": 0.35962966084480286,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.71875,
+              "unchanged_attribute_accuracy": 0.71875,
+              "exact_scene_accuracy": 0.3125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1435546875,
+              "unchanged_attribute_accuracy": 0.422607421875,
+              "exact_scene_accuracy": 0.01806640625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03125,
+              "unchanged_attribute_accuracy": 0.703125,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 104,
+      "architecture_width": 8,
+      "selected_epoch": 49,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.9166666865348816,
+            "attribute_accuracy": 0.9375,
+            "exact_scene_accuracy": 0.8125
+          },
+          "distance": {
+            "pearson": 0.6226279735565186,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.9375,
+              "unchanged_attribute_accuracy": 0.921875,
+              "exact_scene_accuracy": 0.78125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.21435546875,
+              "unchanged_attribute_accuracy": 0.444091796875,
+              "exact_scene_accuracy": 0.02001953125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03125,
+              "unchanged_attribute_accuracy": 0.921875,
+              "exact_scene_accuracy": 0.03125
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.8333333134651184,
+            "attribute_accuracy": 0.8125,
+            "exact_scene_accuracy": 0.625
+          },
+          "distance": {
+            "pearson": 0.49469423294067383,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.90625,
+              "unchanged_attribute_accuracy": 0.75,
+              "exact_scene_accuracy": 0.53125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.14697265625,
+              "unchanged_attribute_accuracy": 0.5302734375,
+              "exact_scene_accuracy": 0.03759765625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0625,
+              "unchanged_attribute_accuracy": 0.765625,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 1.0,
+            "validation_attribute_accuracy": 0.6666666865348816,
+            "attribute_accuracy": 0.8125,
+            "exact_scene_accuracy": 0.5
+          },
+          "distance": {
+            "pearson": 0.4817335307598114,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.75,
+              "unchanged_attribute_accuracy": 0.6875,
+              "exact_scene_accuracy": 0.34375
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.07275390625,
+              "unchanged_attribute_accuracy": 0.480224609375,
+              "exact_scene_accuracy": 0.0087890625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.734375,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 105,
+      "architecture_width": 8,
+      "selected_epoch": 40,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.8611111044883728,
+            "attribute_accuracy": 0.9583333134651184,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.48213914036750793,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 0.9375,
+              "exact_scene_accuracy": 0.875
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.19580078125,
+              "unchanged_attribute_accuracy": 0.47021484375,
+              "exact_scene_accuracy": 0.06396484375
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.9375,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.7777777910232544,
+            "attribute_accuracy": 0.6458333134651184,
+            "exact_scene_accuracy": 0.25
+          },
+          "distance": {
+            "pearson": 0.3890424370765686,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.75,
+              "unchanged_attribute_accuracy": 0.6875,
+              "exact_scene_accuracy": 0.375
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1787109375,
+              "unchanged_attribute_accuracy": 0.5087890625,
+              "exact_scene_accuracy": 0.04150390625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.15625,
+              "unchanged_attribute_accuracy": 0.625,
+              "exact_scene_accuracy": 0.03125
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.7222222089767456,
+            "attribute_accuracy": 0.8333333134651184,
+            "exact_scene_accuracy": 0.5625
+          },
+          "distance": {
+            "pearson": 0.43190932273864746,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.875,
+              "unchanged_attribute_accuracy": 0.6875,
+              "exact_scene_accuracy": 0.34375
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.09130859375,
+              "unchanged_attribute_accuracy": 0.502685546875,
+              "exact_scene_accuracy": 0.02978515625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.71875,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 101,
+      "architecture_width": 32,
+      "selected_epoch": 35,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.8162268400192261,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.0078125,
+              "unchanged_attribute_accuracy": 0.9716796875,
+              "exact_scene_accuracy": 0.0068359375
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.44383835792541504,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.04345703125,
+              "unchanged_attribute_accuracy": 0.80517578125,
+              "exact_scene_accuracy": 0.02587890625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 0.9722222089767456,
+            "attribute_accuracy": 0.9583333134651184,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.5868094563484192,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 0.90625,
+              "exact_scene_accuracy": 0.8125
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.09423828125,
+              "unchanged_attribute_accuracy": 0.651611328125,
+              "exact_scene_accuracy": 0.0419921875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.90625,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 102,
+      "architecture_width": 32,
+      "selected_epoch": 38,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.7875404357910156,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.00634765625,
+              "unchanged_attribute_accuracy": 0.958984375,
+              "exact_scene_accuracy": 0.005859375
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 0.9444444179534912,
+            "attribute_accuracy": 0.9583333134651184,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.6080605983734131,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.96875,
+              "unchanged_attribute_accuracy": 0.984375,
+              "exact_scene_accuracy": 0.9375
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.06298828125,
+              "unchanged_attribute_accuracy": 0.785400390625,
+              "exact_scene_accuracy": 0.03857421875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03125,
+              "unchanged_attribute_accuracy": 0.984375,
+              "exact_scene_accuracy": 0.03125
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 0.9722222089767456,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.6824743151664734,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.96875,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.96875
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.10009765625,
+              "unchanged_attribute_accuracy": 0.68310546875,
+              "exact_scene_accuracy": 0.04248046875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 103,
+      "architecture_width": 32,
+      "selected_epoch": 117,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.8085145950317383,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.00927734375,
+              "unchanged_attribute_accuracy": 0.952392578125,
+              "exact_scene_accuracy": 0.00830078125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 0.9722222089767456,
+            "attribute_accuracy": 0.9583333134651184,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.7678742408752441,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.96875,
+              "unchanged_attribute_accuracy": 0.9375,
+              "exact_scene_accuracy": 0.875
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.0380859375,
+              "unchanged_attribute_accuracy": 0.80078125,
+              "exact_scene_accuracy": 0.0244140625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.9375,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 1.0,
+            "validation_attribute_accuracy": 0.9722222089767456,
+            "attribute_accuracy": 0.9583333134651184,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.6711630821228027,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 0.921875,
+              "exact_scene_accuracy": 0.84375
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.02783203125,
+              "unchanged_attribute_accuracy": 0.802001953125,
+              "exact_scene_accuracy": 0.01904296875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.921875,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 104,
+      "architecture_width": 32,
+      "selected_epoch": 32,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.6947193741798401,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.0048828125,
+              "unchanged_attribute_accuracy": 0.968994140625,
+              "exact_scene_accuracy": 0.00439453125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.6499862670898438,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1416015625,
+              "unchanged_attribute_accuracy": 0.584716796875,
+              "exact_scene_accuracy": 0.0419921875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 0.9583333134651184,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.6642075777053833,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.90625,
+              "unchanged_attribute_accuracy": 0.96875,
+              "exact_scene_accuracy": 0.875
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1572265625,
+              "unchanged_attribute_accuracy": 0.474609375,
+              "exact_scene_accuracy": 0.0390625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.96875,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 42,
+      "model_seed": 105,
+      "architecture_width": 32,
+      "selected_epoch": 33,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.8008848428726196,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.005859375,
+              "unchanged_attribute_accuracy": 0.9716796875,
+              "exact_scene_accuracy": 0.005859375
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.5966389179229736,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.0546875,
+              "unchanged_attribute_accuracy": 0.79833984375,
+              "exact_scene_accuracy": 0.03466796875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 0.8888888955116272,
+            "attribute_accuracy": 0.9375,
+            "exact_scene_accuracy": 0.8125
+          },
+          "distance": {
+            "pearson": 0.5396167039871216,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 32,
+            "learned": {
+              "edited_attribute_accuracy": 0.96875,
+              "unchanged_attribute_accuracy": 0.890625,
+              "exact_scene_accuracy": 0.75
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.15673828125,
+              "unchanged_attribute_accuracy": 0.528564453125,
+              "exact_scene_accuracy": 0.0517578125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03125,
+              "unchanged_attribute_accuracy": 0.890625,
+              "exact_scene_accuracy": 0.03125
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": null,
+      "architecture_width": null,
+      "conditions": {
+        "one_hot_identity": {
+          "width": 12,
+          "readout": {
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.9961161017417908,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.03229166567325592,
+              "unchanged_attribute_accuracy": 0.8989583253860474,
+              "exact_scene_accuracy": 0.03072916716337204
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 101,
+      "architecture_width": 4,
+      "selected_epoch": 36,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 4,
+          "readout": {
+            "alpha": 1.0,
+            "validation_attribute_accuracy": 0.6944444179534912,
+            "attribute_accuracy": 0.5208333134651184,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.21032559871673584,
+            "permutation_p": 0.005,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.5,
+              "unchanged_attribute_accuracy": 0.46666666865348816,
+              "exact_scene_accuracy": 0.03333333507180214
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1145833358168602,
+              "unchanged_attribute_accuracy": 0.3192708194255829,
+              "exact_scene_accuracy": 0.0020833334419876337
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.06666667014360428,
+              "unchanged_attribute_accuracy": 0.46666666865348816,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6111111044883728,
+            "attribute_accuracy": 0.625,
+            "exact_scene_accuracy": 0.3125
+          },
+          "distance": {
+            "pearson": 0.2399057000875473,
+            "permutation_p": 0.003,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.699999988079071,
+              "unchanged_attribute_accuracy": 0.46666666865348816,
+              "exact_scene_accuracy": 0.1666666716337204
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.21979166567325592,
+              "unchanged_attribute_accuracy": 0.40833333134651184,
+              "exact_scene_accuracy": 0.04062499850988388
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.13333334028720856,
+              "unchanged_attribute_accuracy": 0.5666666626930237,
+              "exact_scene_accuracy": 0.06666667014360428
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6666666865348816,
+            "attribute_accuracy": 0.5625,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.25273561477661133,
+            "permutation_p": 0.006,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.5333333611488342,
+              "unchanged_attribute_accuracy": 0.5,
+              "exact_scene_accuracy": 0.10000000149011612
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.08437500149011612,
+              "unchanged_attribute_accuracy": 0.40677082538604736,
+              "exact_scene_accuracy": 0.01145833358168602
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.5333333611488342,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 102,
+      "architecture_width": 4,
+      "selected_epoch": 51,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.5833333134651184,
+            "attribute_accuracy": 0.6041666865348816,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.34886065125465393,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.7333333492279053,
+              "unchanged_attribute_accuracy": 0.550000011920929,
+              "exact_scene_accuracy": 0.1666666716337204
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.13958333432674408,
+              "unchanged_attribute_accuracy": 0.4098958373069763,
+              "exact_scene_accuracy": 0.014583333395421505
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.550000011920929,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.5833333134651184,
+            "attribute_accuracy": 0.4791666567325592,
+            "exact_scene_accuracy": 0.0
+          },
+          "distance": {
+            "pearson": 0.331111341714859,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.5666666626930237,
+              "unchanged_attribute_accuracy": 0.5833333134651184,
+              "exact_scene_accuracy": 0.10000000149011612
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.15729166567325592,
+              "unchanged_attribute_accuracy": 0.44713541865348816,
+              "exact_scene_accuracy": 0.03177083283662796
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.06666667014360428,
+              "unchanged_attribute_accuracy": 0.5166666507720947,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 1.0,
+            "validation_attribute_accuracy": 0.5,
+            "attribute_accuracy": 0.5416666865348816,
+            "exact_scene_accuracy": 0.0625
+          },
+          "distance": {
+            "pearson": 0.26640215516090393,
+            "permutation_p": 0.003,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.46666666865348816,
+              "unchanged_attribute_accuracy": 0.5333333611488342,
+              "exact_scene_accuracy": 0.03333333507180214
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.07343749701976776,
+              "unchanged_attribute_accuracy": 0.4153645932674408,
+              "exact_scene_accuracy": 0.0052083334885537624
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.5333333611488342,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 103,
+      "architecture_width": 4,
+      "selected_epoch": 53,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6111111044883728,
+            "attribute_accuracy": 0.6666666865348816,
+            "exact_scene_accuracy": 0.375
+          },
+          "distance": {
+            "pearson": 0.5717502236366272,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.7333333492279053,
+              "unchanged_attribute_accuracy": 0.6499999761581421,
+              "exact_scene_accuracy": 0.36666667461395264
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.20260415971279144,
+              "unchanged_attribute_accuracy": 0.4671874940395355,
+              "exact_scene_accuracy": 0.05520833283662796
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.10000000149011612,
+              "unchanged_attribute_accuracy": 0.6499999761581421,
+              "exact_scene_accuracy": 0.03333333507180214
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6388888955116272,
+            "attribute_accuracy": 0.5416666865348816,
+            "exact_scene_accuracy": 0.1875
+          },
+          "distance": {
+            "pearson": 0.345304936170578,
+            "permutation_p": 0.002,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.5333333611488342,
+              "unchanged_attribute_accuracy": 0.5666666626930237,
+              "exact_scene_accuracy": 0.20000000298023224
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1796875,
+              "unchanged_attribute_accuracy": 0.49817708134651184,
+              "exact_scene_accuracy": 0.0546875
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.13333334028720856,
+              "unchanged_attribute_accuracy": 0.5666666626930237,
+              "exact_scene_accuracy": 0.06666667014360428
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.5,
+            "attribute_accuracy": 0.5833333134651184,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.22325806319713593,
+            "permutation_p": 0.015,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.4000000059604645,
+              "unchanged_attribute_accuracy": 0.5833333134651184,
+              "exact_scene_accuracy": 0.10000000149011612
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.0729166641831398,
+              "unchanged_attribute_accuracy": 0.4190104305744171,
+              "exact_scene_accuracy": 0.0026041667442768812
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03333333507180214,
+              "unchanged_attribute_accuracy": 0.6000000238418579,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 104,
+      "architecture_width": 4,
+      "selected_epoch": 29,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.7222222089767456,
+            "attribute_accuracy": 0.6041666865348816,
+            "exact_scene_accuracy": 0.25
+          },
+          "distance": {
+            "pearson": 0.45219242572784424,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.6000000238418579,
+              "unchanged_attribute_accuracy": 0.6499999761581421,
+              "exact_scene_accuracy": 0.23333333432674408
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1822916716337204,
+              "unchanged_attribute_accuracy": 0.5424479246139526,
+              "exact_scene_accuracy": 0.04374999925494194
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.13333334028720856,
+              "unchanged_attribute_accuracy": 0.6499999761581421,
+              "exact_scene_accuracy": 0.03333333507180214
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6111111044883728,
+            "attribute_accuracy": 0.4375,
+            "exact_scene_accuracy": 0.0
+          },
+          "distance": {
+            "pearson": 0.44088101387023926,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.6333333253860474,
+              "unchanged_attribute_accuracy": 0.5,
+              "exact_scene_accuracy": 0.06666667014360428
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.19062499701976776,
+              "unchanged_attribute_accuracy": 0.4138020873069763,
+              "exact_scene_accuracy": 0.02031249925494194
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.1666666716337204,
+              "unchanged_attribute_accuracy": 0.38333332538604736,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.5,
+            "attribute_accuracy": 0.5625,
+            "exact_scene_accuracy": 0.1875
+          },
+          "distance": {
+            "pearson": 0.2610500156879425,
+            "permutation_p": 0.003,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.5666666626930237,
+              "unchanged_attribute_accuracy": 0.5333333611488342,
+              "exact_scene_accuracy": 0.13333334028720856
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.11770833283662796,
+              "unchanged_attribute_accuracy": 0.4346354305744171,
+              "exact_scene_accuracy": 0.015625
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.06666667014360428,
+              "unchanged_attribute_accuracy": 0.46666666865348816,
+              "exact_scene_accuracy": 0.03333333507180214
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 105,
+      "architecture_width": 4,
+      "selected_epoch": 34,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6666666865348816,
+            "attribute_accuracy": 0.625,
+            "exact_scene_accuracy": 0.3125
+          },
+          "distance": {
+            "pearson": 0.4239712953567505,
+            "permutation_p": 0.002,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.6000000238418579,
+              "unchanged_attribute_accuracy": 0.550000011920929,
+              "exact_scene_accuracy": 0.23333333432674408
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.12447916716337204,
+              "unchanged_attribute_accuracy": 0.3830729126930237,
+              "exact_scene_accuracy": 0.01614583283662796
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.550000011920929,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.3611111044883728,
+            "attribute_accuracy": 0.4791666567325592,
+            "exact_scene_accuracy": 0.0625
+          },
+          "distance": {
+            "pearson": 0.3129149377346039,
+            "permutation_p": 0.002,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.5,
+              "unchanged_attribute_accuracy": 0.44999998807907104,
+              "exact_scene_accuracy": 0.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.12656250596046448,
+              "unchanged_attribute_accuracy": 0.36796873807907104,
+              "exact_scene_accuracy": 0.0052083334885537624
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.06666667014360428,
+              "unchanged_attribute_accuracy": 0.4333333373069763,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 4,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.3055555522441864,
+            "attribute_accuracy": 0.5625,
+            "exact_scene_accuracy": 0.125
+          },
+          "distance": {
+            "pearson": 0.23969833552837372,
+            "permutation_p": 0.007,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.3333333432674408,
+              "unchanged_attribute_accuracy": 0.699999988079071,
+              "exact_scene_accuracy": 0.13333334028720856
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.07760416716337204,
+              "unchanged_attribute_accuracy": 0.44583332538604736,
+              "exact_scene_accuracy": 0.0078125
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03333333507180214,
+              "unchanged_attribute_accuracy": 0.5833333134651184,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 101,
+      "architecture_width": 8,
+      "selected_epoch": 84,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 0.9583333134651184,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.677448570728302,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.9333333373069763,
+              "unchanged_attribute_accuracy": 0.9666666388511658,
+              "exact_scene_accuracy": 0.8666666746139526
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.2161458283662796,
+              "unchanged_attribute_accuracy": 0.43046873807907104,
+              "exact_scene_accuracy": 0.03854166716337204
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.9666666388511658,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.7777777910232544,
+            "attribute_accuracy": 0.7083333134651184,
+            "exact_scene_accuracy": 0.3125
+          },
+          "distance": {
+            "pearson": 0.39376169443130493,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.8666666746139526,
+              "unchanged_attribute_accuracy": 0.8166666626930237,
+              "exact_scene_accuracy": 0.5666666626930237
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1744791716337204,
+              "unchanged_attribute_accuracy": 0.5557291507720947,
+              "exact_scene_accuracy": 0.05364583432674408
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.10000000149011612,
+              "unchanged_attribute_accuracy": 0.7166666388511658,
+              "exact_scene_accuracy": 0.03333333507180214
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.8611111044883728,
+            "attribute_accuracy": 0.875,
+            "exact_scene_accuracy": 0.6875
+          },
+          "distance": {
+            "pearson": 0.4351169466972351,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.8333333134651184,
+              "unchanged_attribute_accuracy": 0.8333333134651184,
+              "exact_scene_accuracy": 0.5666666626930237
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.10312499850988388,
+              "unchanged_attribute_accuracy": 0.5369791388511658,
+              "exact_scene_accuracy": 0.02708333358168602
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.8500000238418579,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 102,
+      "architecture_width": 8,
+      "selected_epoch": 46,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.9166666865348816,
+            "attribute_accuracy": 0.9583333134651184,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.543445885181427,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.9666666388511658,
+              "unchanged_attribute_accuracy": 0.9666666388511658,
+              "exact_scene_accuracy": 0.8999999761581421
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.15781250596046448,
+              "unchanged_attribute_accuracy": 0.43437498807907104,
+              "exact_scene_accuracy": 0.01822916604578495
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.9666666388511658,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 0.75,
+            "attribute_accuracy": 0.7083333134651184,
+            "exact_scene_accuracy": 0.3125
+          },
+          "distance": {
+            "pearson": 0.44014862179756165,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.7666666507720947,
+              "unchanged_attribute_accuracy": 0.699999988079071,
+              "exact_scene_accuracy": 0.36666667461395264
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.14114584028720856,
+              "unchanged_attribute_accuracy": 0.5434895753860474,
+              "exact_scene_accuracy": 0.04791666567325592
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.10000000149011612,
+              "unchanged_attribute_accuracy": 0.6666666865348816,
+              "exact_scene_accuracy": 0.06666667014360428
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.7222222089767456,
+            "attribute_accuracy": 0.7708333134651184,
+            "exact_scene_accuracy": 0.4375
+          },
+          "distance": {
+            "pearson": 0.34207022190093994,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.8666666746139526,
+              "unchanged_attribute_accuracy": 0.6666666865348816,
+              "exact_scene_accuracy": 0.3333333432674408
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.08229167014360428,
+              "unchanged_attribute_accuracy": 0.500781238079071,
+              "exact_scene_accuracy": 0.02187499962747097
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03333333507180214,
+              "unchanged_attribute_accuracy": 0.699999988079071,
+              "exact_scene_accuracy": 0.03333333507180214
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 103,
+      "architecture_width": 8,
+      "selected_epoch": 56,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 0.9583333134651184,
+            "exact_scene_accuracy": 0.875
+          },
+          "distance": {
+            "pearson": 0.5794510841369629,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.9666666388511658,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.9666666388511658
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1380208283662796,
+              "unchanged_attribute_accuracy": 0.59375,
+              "exact_scene_accuracy": 0.05000000074505806
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.8611111044883728,
+            "attribute_accuracy": 0.7916666865348816,
+            "exact_scene_accuracy": 0.5625
+          },
+          "distance": {
+            "pearson": 0.6066881418228149,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.7666666507720947,
+              "unchanged_attribute_accuracy": 0.8333333134651184,
+              "exact_scene_accuracy": 0.5333333611488342
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.16197916865348816,
+              "unchanged_attribute_accuracy": 0.6002604365348816,
+              "exact_scene_accuracy": 0.05885416641831398
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03333333507180214,
+              "unchanged_attribute_accuracy": 0.8333333134651184,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.75,
+            "attribute_accuracy": 0.7916666865348816,
+            "exact_scene_accuracy": 0.4375
+          },
+          "distance": {
+            "pearson": 0.45205849409103394,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.7666666507720947,
+              "unchanged_attribute_accuracy": 0.8500000238418579,
+              "exact_scene_accuracy": 0.5666666626930237
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.07500000298023224,
+              "unchanged_attribute_accuracy": 0.6000000238418579,
+              "exact_scene_accuracy": 0.02239583246409893
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.8166666626930237,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 104,
+      "architecture_width": 8,
+      "selected_epoch": 31,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.6211751699447632,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.17031249403953552,
+              "unchanged_attribute_accuracy": 0.39244791865348816,
+              "exact_scene_accuracy": 0.01614583283662796
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.8611111044883728,
+            "attribute_accuracy": 0.9166666865348816,
+            "exact_scene_accuracy": 0.75
+          },
+          "distance": {
+            "pearson": 0.5617923736572266,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.9666666388511658,
+              "unchanged_attribute_accuracy": 0.7166666388511658,
+              "exact_scene_accuracy": 0.46666666865348816
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.13906249403953552,
+              "unchanged_attribute_accuracy": 0.569531261920929,
+              "exact_scene_accuracy": 0.04739583283662796
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03333333507180214,
+              "unchanged_attribute_accuracy": 0.8333333134651184,
+              "exact_scene_accuracy": 0.03333333507180214
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.8055555820465088,
+            "attribute_accuracy": 0.7083333134651184,
+            "exact_scene_accuracy": 0.375
+          },
+          "distance": {
+            "pearson": 0.3703824281692505,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.699999988079071,
+              "unchanged_attribute_accuracy": 0.7666666507720947,
+              "exact_scene_accuracy": 0.5333333611488342
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.15781250596046448,
+              "unchanged_attribute_accuracy": 0.4609375,
+              "exact_scene_accuracy": 0.02656250074505806
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.10000000149011612,
+              "unchanged_attribute_accuracy": 0.6666666865348816,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 105,
+      "architecture_width": 8,
+      "selected_epoch": 36,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 8,
+          "readout": {
+            "alpha": 1.0,
+            "validation_attribute_accuracy": 0.9722222089767456,
+            "attribute_accuracy": 0.8958333134651184,
+            "exact_scene_accuracy": 0.6875
+          },
+          "distance": {
+            "pearson": 0.6384103298187256,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.8999999761581421,
+              "unchanged_attribute_accuracy": 0.8999999761581421,
+              "exact_scene_accuracy": 0.699999988079071
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.11354167014360428,
+              "unchanged_attribute_accuracy": 0.6072916388511658,
+              "exact_scene_accuracy": 0.04114583507180214
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.8999999761581421,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.7222222089767456,
+            "attribute_accuracy": 0.75,
+            "exact_scene_accuracy": 0.3125
+          },
+          "distance": {
+            "pearson": 0.42647790908813477,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.800000011920929,
+              "unchanged_attribute_accuracy": 0.7166666388511658,
+              "exact_scene_accuracy": 0.4000000059604645
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1015625,
+              "unchanged_attribute_accuracy": 0.553906261920929,
+              "exact_scene_accuracy": 0.02604166604578495
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.03333333507180214,
+              "unchanged_attribute_accuracy": 0.6833333373069763,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 8,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 0.6944444179534912,
+            "attribute_accuracy": 0.75,
+            "exact_scene_accuracy": 0.3125
+          },
+          "distance": {
+            "pearson": 0.2435474991798401,
+            "permutation_p": 0.008,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.7666666507720947,
+              "unchanged_attribute_accuracy": 0.7333333492279053,
+              "exact_scene_accuracy": 0.36666667461395264
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.09062500298023224,
+              "unchanged_attribute_accuracy": 0.47447916865348816,
+              "exact_scene_accuracy": 0.01822916604578495
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.7333333492279053,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 101,
+      "architecture_width": 32,
+      "selected_epoch": 50,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.7179044485092163,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.004687500186264515,
+              "unchanged_attribute_accuracy": 0.9776041507720947,
+              "exact_scene_accuracy": 0.004166666883975267
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.5773590803146362,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.03333333507180214,
+              "unchanged_attribute_accuracy": 0.875781238079071,
+              "exact_scene_accuracy": 0.0234375
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 1.0,
+            "validation_attribute_accuracy": 0.9722222089767456,
+            "attribute_accuracy": 0.9791666865348816,
+            "exact_scene_accuracy": 0.9375
+          },
+          "distance": {
+            "pearson": 0.41066187620162964,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.03489583358168602,
+              "unchanged_attribute_accuracy": 0.8088541626930237,
+              "exact_scene_accuracy": 0.02500000037252903
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 102,
+      "architecture_width": 32,
+      "selected_epoch": 300,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.8013817071914673,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.008854166604578495,
+              "unchanged_attribute_accuracy": 0.944531261920929,
+              "exact_scene_accuracy": 0.008854166604578495
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.5523498058319092,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 0.9833333492279053,
+              "exact_scene_accuracy": 0.9666666388511658
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.06093750149011612,
+              "unchanged_attribute_accuracy": 0.7986978888511658,
+              "exact_scene_accuracy": 0.04479166492819786
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 0.8958333134651184,
+            "exact_scene_accuracy": 0.6875
+          },
+          "distance": {
+            "pearson": 0.55796879529953,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.9333333373069763,
+              "unchanged_attribute_accuracy": 0.8500000238418579,
+              "exact_scene_accuracy": 0.6666666865348816
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.1328125,
+              "unchanged_attribute_accuracy": 0.5776041746139526,
+              "exact_scene_accuracy": 0.04635416716337204
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 0.8500000238418579,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 103,
+      "architecture_width": 32,
+      "selected_epoch": 37,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.7505204677581787,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.008854166604578495,
+              "unchanged_attribute_accuracy": 0.9622395634651184,
+              "exact_scene_accuracy": 0.008854166604578495
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.6402298808097839,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 0.9666666388511658,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.9666666388511658
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.15156249701976776,
+              "unchanged_attribute_accuracy": 0.5536458492279053,
+              "exact_scene_accuracy": 0.0416666679084301
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 1.0,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.5111730098724365,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.01979166641831398,
+              "unchanged_attribute_accuracy": 0.8638020753860474,
+              "exact_scene_accuracy": 0.013020833022892475
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 104,
+      "architecture_width": 32,
+      "selected_epoch": 24,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.7500004172325134,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.0062500000931322575,
+              "unchanged_attribute_accuracy": 0.9674479365348816,
+              "exact_scene_accuracy": 0.0052083334885537624
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.6682791709899902,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.05624999850988388,
+              "unchanged_attribute_accuracy": 0.8338541388511658,
+              "exact_scene_accuracy": 0.03489583358168602
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 0.9444444179534912,
+            "attribute_accuracy": 0.9791666865348816,
+            "exact_scene_accuracy": 0.9375
+          },
+          "distance": {
+            "pearson": 0.4534280300140381,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.13489583134651184,
+              "unchanged_attribute_accuracy": 0.5796874761581421,
+              "exact_scene_accuracy": 0.04583333432674408
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "split_seed": 43,
+      "model_seed": 105,
+      "architecture_width": 32,
+      "selected_epoch": 38,
+      "conditions": {
+        "gaussian_linear": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.0001,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.6731986999511719,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.006770833395421505,
+              "unchanged_attribute_accuracy": 0.9713541865348816,
+              "exact_scene_accuracy": 0.006770833395421505
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "untrained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 0.01,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.5561223030090332,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.03281249850988388,
+              "unchanged_attribute_accuracy": 0.81640625,
+              "exact_scene_accuracy": 0.01718750037252903
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        },
+        "trained_sender": {
+          "width": 32,
+          "readout": {
+            "alpha": 1.0,
+            "validation_attribute_accuracy": 1.0,
+            "attribute_accuracy": 1.0,
+            "exact_scene_accuracy": 1.0
+          },
+          "distance": {
+            "pearson": 0.5167083144187927,
+            "permutation_p": 0.001,
+            "pairs": 120
+          },
+          "arithmetic": {
+            "eligible_edits": 30,
+            "learned": {
+              "edited_attribute_accuracy": 1.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 1.0
+            },
+            "same_norm_random": {
+              "edited_attribute_accuracy": 0.02500000037252903,
+              "unchanged_attribute_accuracy": 0.836718738079071,
+              "exact_scene_accuracy": 0.012500000186264515
+            },
+            "no_edit": {
+              "edited_attribute_accuracy": 0.0,
+              "unchanged_attribute_accuracy": 1.0,
+              "exact_scene_accuracy": 0.0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "splits": {
+    "42": {
+      "train": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "validation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "test": [
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    "43": {
+      "train": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "validation": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "test": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          3
+        ]
+      ]
+    }
+  }
+}
